@@ -1,3 +1,37 @@
 {
- "bets": []
+ "bets": [
+  {
+   "id": "B001",
+   "apelido": "Andre Kalim",
+   "tipo": "multipla",
+   "valor": 50,
+   "odd": 6.4,
+   "pernas": [
+    {
+     "id": "tot:15:8:10:u:214.5",
+     "desc": "akalim x RZabo · Total de pontos: Under 214,5",
+     "odd": 1.86,
+     "status": "aberta"
+    },
+    {
+     "id": "tot:15:2:9:o:209.5",
+     "desc": "RaphaMansur x SUZAO · Total de pontos: Over 209,5",
+     "odd": 1.83,
+     "status": "aberta"
+    },
+    {
+     "id": "pts:15:6:o:101.5",
+     "desc": "urimus: Over 101,5",
+     "odd": 1.88,
+     "status": "aberta"
+    }
+   ],
+   "status": "confirmada",
+   "criada_em": "2026-12-17T18:51:09Z",
+   "liquidada_em": null,
+   "rodada": null,
+   "retorno": null,
+   "origem": "site"
+  }
+ ]
 }
