@@ -116,6 +116,27 @@
    "rodada": null,
    "retorno": null,
    "origem": "site"
+  },
+  {
+   "id": "B006",
+   "apelido": "Yuri",
+   "tipo": "simples",
+   "valor": 20,
+   "odd": 11.87,
+   "pernas": [
+    {
+     "id": "lo:15:10",
+     "desc": "Menor placar da rodada (entre os 6 times dos playoffs): RZabo",
+     "odd": 11.87,
+     "status": "aberta"
+    }
+   ],
+   "status": "confirmada",
+   "criada_em": "2026-12-17T18:58:01Z",
+   "liquidada_em": null,
+   "rodada": null,
+   "retorno": null,
+   "origem": "site"
   }
  ]
 }
