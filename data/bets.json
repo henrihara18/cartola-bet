@@ -32,6 +32,27 @@
    "rodada": null,
    "retorno": null,
    "origem": "site"
+  },
+  {
+   "id": "B002",
+   "apelido": "Yuri",
+   "tipo": "simples",
+   "valor": 50,
+   "odd": 2.45,
+   "pernas": [
+    {
+     "id": "sp:champ_final_ge:120:y",
+     "desc": "Campeão faz 120+ na final: Sim",
+     "odd": 2.45,
+     "status": "aberta"
+    }
+   ],
+   "status": "confirmada",
+   "criada_em": "2026-12-17T18:54:17Z",
+   "liquidada_em": null,
+   "rodada": null,
+   "retorno": null,
+   "origem": "site"
   }
  ]
 }
