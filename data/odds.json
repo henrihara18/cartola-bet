@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T18:54:35Z",
+ "updated_at": "2026-12-17T18:56:51Z",
  "season": 2026,
  "week": 15,
  "league": "Cartola 2024",
@@ -909,8 +909,8 @@
      "groups": [
       "g:15:2:9"
      ],
-     "odd": 1.76,
-     "prev": null
+     "odd": 1.82,
+     "prev": 1.76
     },
     {
      "id": "ml:15:2:9:9",
@@ -923,8 +923,8 @@
      "groups": [
       "g:15:2:9"
      ],
-     "odd": 1.94,
-     "prev": null
+     "odd": 1.87,
+     "prev": 1.94
     }
    ],
    "open": true
@@ -1094,8 +1094,8 @@
       1
      ],
      "groups": [],
-     "odd": 1.88,
-     "prev": null
+     "odd": 1.94,
+     "prev": 1.88
     },
     {
      "id": "pts:15:1:u:105.5",
@@ -1105,8 +1105,8 @@
       1
      ],
      "groups": [],
-     "odd": 1.82,
-     "prev": 1.81
+     "odd": 1.76,
+     "prev": 1.82
     }
    ],
    "open": true
@@ -2022,8 +2022,8 @@
       "*"
      ],
      "groups": [],
-     "odd": 1.98,
-     "prev": null
+     "odd": 1.91,
+     "prev": 1.98
     },
     {
      "id": "sp:champ_seed12:n",
@@ -2033,8 +2033,8 @@
       "*"
      ],
      "groups": [],
-     "odd": 1.73,
-     "prev": null
+     "odd": 1.79,
+     "prev": 1.73
     }
    ],
    "open": true
