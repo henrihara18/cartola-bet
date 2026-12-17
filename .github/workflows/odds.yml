@@ -1,0 +1,78 @@
+name: odds
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - "data/bets.json"
+      - "config.json"
+      - "fdh/**"
+      - "index.html"
+      - "app.js"
+      - "style.css"
+      - ".github/workflows/odds.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: odds
+  cancel-in-progress: false
+
+jobs:
+  odds:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Testes
+        run: python -m unittest discover -s tests
+      - name: Testes da função de apostas
+        run: node --test vercel/test/bet.test.js
+      - name: Recalcula as odds
+        run: python -m fdh.price
+      - name: Grava odds.json no repositório
+        run: |
+          git config user.name "fdh-bet-bot"
+          git config user.email "actions@users.noreply.github.com"
+          # Se alguém gravou no main durante a execução (aposta pelo site, outro commit de odds),
+          # descarta o cálculo, pega o main mais novo e recalcula em cima dele.
+          for tentativa in 1 2 3 4; do
+            git add data/odds.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -q -m "odds: atualização automática"
+            if git push -q origin HEAD:main; then exit 0; fi
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python -m fdh.price
+          done
+          echo "Não consegui gravar odds.json depois de 4 tentativas" && exit 1
+      - name: Monta o site
+        run: |
+          mkdir -p _site/data
+          cp index.html app.js style.css _site/
+          cp data/odds.json data/bets.json _site/data/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  publica:
+    needs: odds
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
