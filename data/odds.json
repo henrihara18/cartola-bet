@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T18:51:26Z",
+ "updated_at": "2026-12-17T18:54:35Z",
  "season": 2026,
  "week": 15,
  "league": "Cartola 2024",
@@ -2090,8 +2090,8 @@
       "*"
      ],
      "groups": [],
-     "odd": 2.45,
-     "prev": null
+     "odd": 2.31,
+     "prev": 2.45
     },
     {
      "id": "sp:champ_final_ge:120:n",
@@ -2101,8 +2101,8 @@
       "*"
      ],
      "groups": [],
-     "odd": 1.48,
-     "prev": null
+     "odd": 1.54,
+     "prev": 1.48
     }
    ],
    "open": true
