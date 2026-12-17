@@ -6,7 +6,7 @@ const { decodeTicket, buildBets, BetError, checksum } = require("../lib/bet");
 
 function encode(tipo, valor, apelido, legs) {
   const raw = Buffer.from(["1", tipo, String(valor), apelido, legs.map((l) => `${l.id}@${l.odd.toFixed(2)}`).join(";")].join("|"), "utf8");
-  return "FDH-" + raw.toString("base64").replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "") + "-" + checksum(raw);
+  return "CTL-" + raw.toString("base64").replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "") + "-" + checksum(raw);
 }
 
 const NOW = new Date("2026-12-16T12:00:00Z");
@@ -31,7 +31,7 @@ test("decodifica o mesmo código que o site e o Python geram", () => {
   const t = decodeTicket(encode("M", 20, "Zé do Pão", [{ id: "hc:15:5:6:5:-26.5", odd: 1.83 }, { id: "tloser:9", odd: 2.72 }]));
   assert.deepStrictEqual(t, { tipo: "M", valor: 20, apelido: "Zé do Pão", legs: [{ id: "hc:15:5:6:5:-26.5", odd: 1.83 }, { id: "tloser:9", odd: 2.72 }] });
   // bilhete real confirmado à mão (B001)
-  const real = decodeTicket("FDH-MXxNfDV8YmV0b3xleGFjdDoyLTVANS43Nzt0bG9zZXI6MTBAMi45NQ-ef27");
+  const real = decodeTicket("CTL-MXxNfDV8YmV0b3xleGFjdDoyLTVANS43Nzt0bG9zZXI6MTBAMi45NQ-ef27");
   assert.deepStrictEqual(real.legs, [{ id: "exact:2-5", odd: 5.77 }, { id: "tloser:10", odd: 2.95 }]);
   assert.strictEqual(real.valor, 5);
 });

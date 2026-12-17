@@ -1,4 +1,4 @@
-"""FDH Bet: lógica pura (sem rede). Chaves, simulação, preços, limites, código e liquidação."""
+"""Cartola Bet (base FDH Bet): lógica pura (sem rede). Chaves, simulação, preços, limites, código e liquidação."""
 from __future__ import annotations
 
 import base64
@@ -236,7 +236,7 @@ def price_market(market, exposures, cfg):
 
 # ---------------------------------------------------------------- mercados
 
-ROUND_NAMES_P = {1: "playoff, 1ª rodada", 2: "playoff, semifinal"}
+ROUND_NAMES_P = {1: "playoff, 1ª rodada (quartas)", 2: "playoff, semifinal"}
 ROUND_NAMES_T = {1: "toilet, 1ª rodada: quem perde segue na chave", 2: "toilet, semi: quem perde vai à final",
                  3: "toilet, final: quem perde paga a prenda"}
 
@@ -298,7 +298,9 @@ def build_markets(ctx, cfg):
     # ---- jogos da semana
     sec = f"Semana {w}: jogos"
     games = []
-    for matches, sim, is_toilet in ((ctx["pm"], ctx["psim"], False), (ctx["tm"], ctx["tsim"], True)):
+    has_toilet = bool(ctx["tm"])
+    brackets = [(ctx["pm"], ctx["psim"], False)] + ([(ctx["tm"], ctx["tsim"], True)] if has_toilet else [])
+    for matches, sim, is_toilet in brackets:
         for g in matches:
             if g["r"] != r:
                 continue
@@ -309,6 +311,8 @@ def build_markets(ctx, cfg):
                 note = "playoff, final"
             elif g["p"] == 3:
                 note = "playoff, disputa de 3º lugar"
+            elif g["p"] == 5:
+                note = "playoff, disputa de 5º lugar"
             else:
                 note = ROUND_NAMES_P.get(g["r"], "playoff")
             games.append((a, b, note, is_toilet))
@@ -342,9 +346,10 @@ def build_markets(ctx, cfg):
                 sels.append(_sel(f"mg:{gk}:{lo}-{hi}", lab, ((ad >= lo) & (ad < hi)).mean()))
         add(f"mg:{gk}", "mg", sec, "Margem de vitória (pontos)", sels, cl, grp, note)
 
-    # ---- pontos por time
+    # ---- pontos por time (sem toilet: só os times com jogo de playoff na semana)
+    wrids = rids if has_toilet else [t for t in rids if any(t in (a, b) for a, b, _, _ in games)]
     sec = f"Semana {w}: pontos por time"
-    for t in rids:
+    for t in wrids:
         x = Sw[:, col[t]]
         line = half_line(float(x.mean()))
         add(f"pts:{w}:{t}", "pts", sec, names[t], [
@@ -353,13 +358,16 @@ def build_markets(ctx, cfg):
 
     # ---- maior e menor placar
     sec = f"Semana {w}: maior e menor placar"
-    cols = {c: rid for rid, c in col.items()}
-    hi_counts = np.bincount(Sw.argmax(axis=1), minlength=len(col)) / len(Sw)
-    lo_counts = np.bincount(Sw.argmin(axis=1), minlength=len(col)) / len(Sw)
-    add(f"hi:{w}", "hi", sec, "Maior placar da rodada (entre os 10 times)",
-        [_sel(f"hi:{w}:{t}", names[t], hi_counts[col[t]]) for t in rids], week_close)
-    add(f"lo:{w}", "lo", sec, "Menor placar da rodada (entre os 10 times)",
-        [_sel(f"lo:{w}:{t}", names[t], lo_counts[col[t]]) for t in rids], week_close)
+    wcols = [col[t] for t in wrids]
+    Sww = Sw[:, wcols]
+    hi_counts = np.bincount(Sww.argmax(axis=1), minlength=len(wcols)) / len(Sw)
+    lo_counts = np.bincount(Sww.argmin(axis=1), minlength=len(wcols)) / len(Sw)
+    quem = f"entre os {len(wrids)} times" + ("" if has_toilet else " com jogo de playoff")
+    if len(wrids) > 2:
+        add(f"hi:{w}", "hi", sec, f"Maior placar da rodada ({quem})",
+            [_sel(f"hi:{w}:{t}", names[t], hi_counts[i]) for i, t in enumerate(wrids)], week_close)
+        add(f"lo:{w}", "lo", sec, f"Menor placar da rodada ({quem})",
+            [_sel(f"lo:{w}:{t}", names[t], lo_counts[i]) for i, t in enumerate(wrids)], week_close)
 
     # ---- longo prazo: playoffs
     sec = "Playoffs: longo prazo"
@@ -381,12 +389,13 @@ def build_markets(ctx, cfg):
 
     # ---- longo prazo: toilet
     sec = "Toilet bowl: longo prazo"
-    tf = ctx["tsim"][final_match(ctx["tm"], 1)]
-    trids = [t for t in rids if ctx["seeds"][t] > ctx["n_playoff"]]
-    add("tloser", "tloser", sec, "Perde o toilet (paga a prenda)",
-        [_sel(f"tloser:{t}", names[t], (tf["l"] == t).mean()) for t in trids], week_close)
-    add("tfinal", "tfinal", sec, "Chega na final do toilet",
-        [_sel(f"tfinal:{t}", names[t], ((tf["a"] == t) | (tf["b"] == t)).mean()) for t in trids], week_close)
+    tf = ctx["tsim"][final_match(ctx["tm"], 1)] if has_toilet else None
+    trids = [t for t in rids if ctx["seeds"][t] > ctx["n_playoff"]] if has_toilet else []
+    if has_toilet:
+        add("tloser", "tloser", sec, "Perde o toilet (paga a prenda)",
+            [_sel(f"tloser:{t}", names[t], (tf["l"] == t).mean()) for t in trids], week_close)
+        add("tfinal", "tfinal", sec, "Chega na final do toilet",
+            [_sel(f"tfinal:{t}", names[t], ((tf["a"] == t) | (tf["b"] == t)).mean()) for t in trids], week_close)
 
     sels = []
     for i, x in enumerate(trids):
@@ -404,11 +413,12 @@ def build_markets(ctx, cfg):
     def yn(key, title, p):
         add(f"sp:{key}", "sp", sec, title, [_sel(f"sp:{key}:y", "Sim", p), _sel(f"sp:{key}:n", "Não", 1 - p)], week_close)
 
-    mx, mn = Sw.max(axis=1), Sw.min(axis=1)
+    mx, mn = Sww.max(axis=1), Sww.min(axis=1)
+    alg = "Algum time" if has_toilet else "Algum time com jogo de playoff"
     for x in sp["any_ge"]:
-        yn(f"any_ge:{w}:{x}", f"Algum time faz {x}+ na semana {w}", (mx >= x).mean())
+        yn(f"any_ge:{w}:{x}", f"{alg} faz {x}+ na semana {w}", (mx >= x).mean())
     for x in sp["any_lt"]:
-        yn(f"any_lt:{w}:{x}", f"Algum time faz menos de {x} na semana {w}", (mn < x).mean())
+        yn(f"any_lt:{w}:{x}", f"{alg} faz menos de {x} na semana {w}", (mn < x).mean())
     pt = [t for a, b, _, tl in games if not tl for t in (a, b)]
     tt = [t for a, b, _, tl in games if tl for t in (a, b)]
     if pt and tt:
@@ -417,14 +427,15 @@ def build_markets(ctx, cfg):
     seed12 = [t for t in prids if ctx["seeds"][t] <= 2]
     yn("champ_seed12", "Campeão é seed 1 ou 2 (" + " ou ".join(names[t] for t in seed12) + ")", np.isin(fm["w"], seed12).mean())
     r1 = [t for g in ctx["pm"] if g["r"] == 1 for t in (g["t1"], g["t2"]) if t]
-    if r1:
+    if r1 and set(r1) | set(seed12) != set(prids):   # numa chave de 6 seria só o "seed 1 ou 2" invertido
         yn("champ_r1", "Campeão sai da 1ª rodada (" + " ou ".join(names[t] for t in r1) + ")", np.isin(fm["w"], r1).mean())
     x = sp["final_margin_lt"]
     yn(f"final_margin_lt:{x}", f"Final decidida por menos de {x} pontos", (np.abs(fm["sa"] - fm["sb"]) < x).mean())
     x = sp["champ_final_ge"]
     yn(f"champ_final_ge:{x}", f"Campeão faz {x}+ na final", (np.maximum(fm["sa"], fm["sb"]) >= x).mean())
-    x = sp["tloser_final_lt"]
-    yn(f"tloser_final_lt:{x}", f"Perdedor do toilet faz menos de {x} na final", (np.minimum(tf["sa"], tf["sb"]) < x).mean())
+    x = sp.get("tloser_final_lt")
+    if has_toilet and x is not None:
+        yn(f"tloser_final_lt:{x}", f"Perdedor do toilet faz menos de {x} na final", (np.minimum(tf["sa"], tf["sb"]) < x).mean())
     return markets
 
 
@@ -497,13 +508,13 @@ def _checksum(data: bytes):
 def encode_ticket(tipo, valor, apelido, legs):
     payload = "|".join(["1", tipo, f"{valor:g}", apelido.replace("|", " "), ";".join(f"{l['id']}@{l['odd']:.2f}" for l in legs)])
     raw = payload.encode("utf-8")
-    return "FDH-" + base64.urlsafe_b64encode(raw).decode().rstrip("=") + "-" + _checksum(raw)
+    return "CTL-" + base64.urlsafe_b64encode(raw).decode().rstrip("=") + "-" + _checksum(raw)
 
 
 def decode_ticket(code):
     code = code.strip()
-    if not code.startswith("FDH-") or code.count("-") < 2:
-        raise ValueError("Código não começa com FDH- ou está incompleto.")
+    if not code.startswith("CTL-") or code.count("-") < 2:
+        raise ValueError("Código não começa com CTL- ou está incompleto.")
     body, chk = code[4:].rsplit("-", 1)
     raw = base64.urlsafe_b64decode(body + "=" * (-len(body) % 4))
     if _checksum(raw) != chk.lower():
@@ -523,9 +534,10 @@ def decode_ticket(code):
 def build_facts(scores_by_week, pm, tm, start_week):
     """scores_by_week {semana: {rid: pts}} só de semanas encerradas."""
     by_round = {w - start_week + 1: sc for w, sc in scores_by_week.items()}
-    pr, tr = resolve_bracket(pm, by_round), resolve_bracket(tm, by_round)
-    fin, thr, tfin = pr[final_match(pm, 1)], pr[final_match(pm, 3)], tr[final_match(tm, 1)]
-    out_title = [g["l"] for g in pr.values() if g["l"] is not None and not (g["p"] == 3)]
+    pr, tr = resolve_bracket(pm, by_round), resolve_bracket(tm, by_round) if tm else {}
+    fin, thr = pr[final_match(pm, 1)], pr[final_match(pm, 3)]
+    tfin = tr[final_match(tm, 1)] if tm else {"l": None, "a": None, "b": None}
+    out_title = [g["l"] for g in pr.values() if g["l"] is not None and g["p"] not in (3, 5)]
 
     def pair(g):
         return [g["a"], g["b"]] if g["a"] is not None and g["b"] is not None else None
@@ -542,7 +554,18 @@ def build_facts(scores_by_week, pm, tm, start_week):
                     "r1": [t for g in pm if g["r"] == 1 for t in (g["t1"], g["t2"]) if t]},
         "toilet": {"loser": tfin["l"], "finalists": pair(tfin)},
         "round_teams": rounds,
+        # sem toilet, maior/menor placar e "algum time" olham só quem tem jogo de playoff na semana
+        "pool": "all" if tm else "games",
     }
+
+
+def week_values(facts, week):
+    """Placares da semana que contam para maior/menor placar e especiais de 'algum time'."""
+    sc = facts["scores"][str(week)]
+    if facts.get("pool", "all") == "all":
+        return list(sc.values())
+    rt = facts["round_teams"].get(str(week), {})
+    return [sc[str(t)] for t in rt.get("playoff", []) + rt.get("toilet", [])]
 
 
 def _wl(cond):
@@ -584,7 +607,7 @@ def settle_selection(sel_id, facts, seeds=None):
     if k in ("hi", "lo"):
         if p[1] not in sc_all:
             return None
-        vals = sc_all[p[1]].values()
+        vals = week_values(facts, p[1])
         target = max(vals) if k == "hi" else min(vals)
         return _wl(sc(p[1], p[2]) == target)
     if k == "champ":
@@ -613,7 +636,7 @@ def settle_selection(sel_id, facts, seeds=None):
         if kind in ("any_ge", "any_lt"):
             if p[2] not in sc_all:
                 return None
-            vals = sc_all[p[2]].values()
+            vals = week_values(facts, p[2])
             hit = max(vals) >= float(p[3]) if kind == "any_ge" else min(vals) < float(p[3])
             return _wl(hit == yes)
         if kind == "toilet_gt_playoff":

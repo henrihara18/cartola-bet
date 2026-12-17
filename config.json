@@ -1,7 +1,8 @@
 {
-  "league_id": "1389348053667844096",
+  "league_id": "1389389901824286720",
   "season": 2026,
   "playoff_week_start": 15,
+  "toilet": false,
   "whatsapp": "5511999188440",
   "model": {
     "sd": 22.0,
@@ -14,16 +15,7 @@
       "Doubtful"
     ],
     "fallback_last_games": 4,
-    "projection_overrides": {
-      "9221": {
-        "name": "Jahmyr Gibbs",
-        "pts": 20
-      },
-      "6790": {
-        "name": "D'Andre Swift",
-        "pts": 15
-      }
-    },
+    "projection_overrides": {},
     "projection_weight": 0.5
   },
   "margin": {
@@ -81,11 +73,10 @@
       60
     ],
     "final_margin_lt": 10,
-    "champ_final_ge": 120,
-    "tloser_final_lt": 80
+    "champ_final_ge": 120
   },
   "freeze": false,
   "suspended": false,
-  "api_url": "https://fdh-bet-vercel.vercel.app/api/bet",
+  "api_url": "",
   "max_multi_legs": 4
 }

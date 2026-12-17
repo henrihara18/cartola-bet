@@ -1,5 +1,5 @@
 "use strict";
-// FDH Bet: site estático. Lê data/odds.json e data/bets.json; o bilhete vira uma mensagem de WhatsApp.
+// Cartola Bet: site estático. Lê data/odds.json e data/bets.json; o bilhete vira uma mensagem de WhatsApp.
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -7,8 +7,8 @@ const num = (x, d = 2) => x.toLocaleString("pt-BR", { minimumFractionDigits: d, 
 const brl = (x) => "R$ " + num(x);
 
 let ODDS = null, BETS = [], SEL = {}; // SEL: id -> {id, odd, label, desc, teams, groups, open}
-const slip = JSON.parse(localStorage.getItem("fdh-slip") || '{"ids":[],"tipo":"S","apelido":"","valor":"","pin":""}');
-const save = () => localStorage.setItem("fdh-slip", JSON.stringify(slip));
+const slip = JSON.parse(localStorage.getItem("ctl-slip") || '{"ids":[],"tipo":"S","apelido":"","valor":"","pin":""}');
+const save = () => localStorage.setItem("ctl-slip", JSON.stringify(slip));
 
 // ---------------------------------------------------------------- regras (iguais às de fdh/model.py)
 function maxStake(odd) {
@@ -26,7 +26,7 @@ function encodeTicket(tipo, valor, apelido, legs) {
   let sum = 0, bin = "";
   bytes.forEach((b, i) => { sum = (sum + (i + 1) * b) % 65536; bin += String.fromCharCode(b); });
   const b64 = btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
-  return `FDH-${b64}-${sum.toString(16).padStart(4, "0")}`;
+  return `CTL-${b64}-${sum.toString(16).padStart(4, "0")}`;
 }
 function validate() {
   const legs = slip.ids.map((id) => SEL[id]);
@@ -145,7 +145,7 @@ async function sendToApi() {
   SENDING = false;
   if (out.ok) {
     const total = out.apostas.reduce((a, b) => a + b.valor, 0);
-    const recibo = [`*FDH Bet* · aposta confirmada de ${out.apelido}`, ...out.apostas.map((b) => `${b.id}: ${b.pernas.map((p) => p.desc).join(" + ")} · ${brl(b.valor)} @ ${num(b.odd)}`)].join(String.fromCharCode(10));
+    const recibo = [`*Cartola Bet* · aposta confirmada de ${out.apelido}`, ...out.apostas.map((b) => `${b.id}: ${b.pernas.map((p) => p.desc).join(" + ")} · ${brl(b.valor)} @ ${num(b.odd)}`)].join(String.fromCharCode(10));
     slip.ids = [];
     renderSlip();
     $("#sheet").hidden = false;
@@ -167,7 +167,7 @@ async function sendToApi() {
 function ticketText() {
   const { legs, valor, odd } = validate();
   const code = encodeTicket(slip.tipo, valor, slip.apelido.trim(), legs);
-  const lines = [`*FDH Bet* · bilhete de ${slip.apelido.trim()}`];
+  const lines = [`*Cartola Bet* · bilhete de ${slip.apelido.trim()}`];
   if (slip.tipo === "M") lines.push(`Múltipla · ${brl(valor)} · odd ${num(odd)}`);
   else lines.push(legs.length > 1 ? `Simples · ${brl(valor)} em cada (total ${brl(valor * legs.length)})` : `Simples · ${brl(valor)}`);
   legs.forEach((l, i) => lines.push(`${i + 1}. ${l.desc} @ ${num(l.odd)}`));
@@ -255,7 +255,7 @@ document.addEventListener("click", (e) => {
 });
 function applyTheme(t) {
   document.documentElement.dataset.theme = t;
-  localStorage.setItem("fdh-theme", t);
+  localStorage.setItem("ctl-theme", t);
   $("#theme").textContent = t === "dark" ? "☀ Modo claro" : "🌙 Modo escuro";
   document.querySelector('meta[name="theme-color"]').content = t === "dark" ? "#0f1115" : "#f4f5f7";
 }

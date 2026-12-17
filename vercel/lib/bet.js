@@ -18,7 +18,7 @@ function checksum(bytes) {
 
 function decodeTicket(code) {
   code = String(code || "").trim();
-  const m = /^FDH-([A-Za-z0-9_-]+)-([0-9a-fA-F]{4})$/.exec(code);
+  const m = /^CTL-([A-Za-z0-9_-]+)-([0-9a-fA-F]{4})$/.exec(code);
   if (!m) throw new BetError("codigo", "Código de bilhete inválido.");
   const raw = Buffer.from(m[1].replace(/-/g, "+").replace(/_/g, "/"), "base64");
   if (checksum(raw) !== m[2].toLowerCase()) throw new BetError("codigo", "Código de bilhete corrompido.");

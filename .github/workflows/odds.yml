@@ -43,7 +43,7 @@ jobs:
         run: python -m fdh.price
       - name: Grava odds.json no repositório
         run: |
-          git config user.name "fdh-bet-bot"
+          git config user.name "cartola-bet-bot"
           git config user.email "actions@users.noreply.github.com"
           # Se alguém gravou no main durante a execução (aposta pelo site, outro commit de odds),
           # descarta o cálculo, pega o main mais novo e recalcula em cima dele.

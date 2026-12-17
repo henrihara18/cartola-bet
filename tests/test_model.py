@@ -250,7 +250,7 @@ class TicketCode(unittest.TestCase):
     def test_tampering_is_detected(self):
         code = model.encode_ticket("S", 50, "x", [{"id": "champ:7", "odd": 2.63}])
         body = code[4:].rsplit("-", 1)
-        broken = "FDH-" + body[0][:-2] + ("A" if body[0][-2] != "A" else "B") + body[0][-1] + "-" + body[1]
+        broken = "CTL-" + body[0][:-2] + ("A" if body[0][-2] != "A" else "B") + body[0][-1] + "-" + body[1]
         with self.assertRaises(ValueError):
             model.decode_ticket(broken)
 
@@ -373,6 +373,84 @@ class Settlement(unittest.TestCase):
             {"id": "ml:15:5:6:6", "odd": 1.5, "status": "aberta"}, {"id": "champ:7", "odd": 2.0, "status": "aberta"}]}
         self.assertTrue(model.settle_bet(lost, f, self.seeds))    # perdeu uma perna: já era
         self.assertEqual((lost["status"], lost["retorno"]), ("perdeu", 0.0))
+
+
+class CartolaNoToilet(unittest.TestCase):
+    """Liga Cartola: 12 times, 6 nos playoffs (seeds 1 e 2 folgam), sem toilet, com disputa de 5º lugar."""
+    RAW = [{"m": 1, "r": 1, "t1": 8, "t2": 10}, {"m": 2, "r": 1, "t1": 2, "t2": 9},
+           {"m": 3, "r": 2, "t1": 1, "t2": None, "t2_from": {"w": 1}}, {"m": 4, "r": 2, "t1": 6, "t2": None, "t2_from": {"w": 2}},
+           {"m": 5, "p": 5, "r": 2, "t1": None, "t2": None, "t1_from": {"l": 1}, "t2_from": {"l": 2}},
+           {"m": 6, "p": 1, "r": 3, "t1": None, "t2": None, "t1_from": {"w": 3}, "t2_from": {"w": 4}},
+           {"m": 7, "p": 3, "r": 3, "t1": None, "t2": None, "t1_from": {"l": 3}, "t2_from": {"l": 4}}]
+    SEEDS = {1: 1, 6: 2, 9: 3, 8: 4, 10: 5, 2: 6, 3: 7, 12: 8, 7: 9, 11: 10, 4: 11, 5: 12}
+
+    def setUp(self):
+        self.pm = model.normalize_bracket(self.RAW)
+        self.col = {t: t - 1 for t in range(1, 13)}
+        self.seeds_s = {str(k): v for k, v in self.SEEDS.items()}
+
+    def markets(self, week=15):
+        rng = np.random.default_rng(1)
+        S = rng.normal(100, 22, (4000, 3, 12))
+        S[:, :, self.col[3]] += 60   # time fora dos playoffs com placar alto não pode aparecer em lugar nenhum
+        ctx = {"week": week, "start_week": 15, "names": {t: f"t{t}" for t in range(1, 13)}, "seeds": self.SEEDS,
+               "S": S, "col": self.col, "pm": self.pm, "tm": [], "psim": model.simulate_bracket(self.pm, S, self.col),
+               "tsim": {}, "n_playoff": 6, "closes": {"week": "2099-01-01T00:00:00Z", "team": {t: "2099-01-01T00:00:00Z" for t in range(1, 13)}}}
+        return {m["id"]: m for m in model.build_markets(ctx, CFG)}
+
+    def test_only_playoff_markets(self):
+        mk = self.markets()
+        self.assertFalse([k for k in mk if k.split(":")[0] in ("tloser", "tfinal", "texact")])
+        self.assertFalse([k for k in mk if "toilet" in k])
+        self.assertEqual(sorted(k for k in mk if k.startswith("ml:")), ["ml:15:2:9", "ml:15:8:10"])
+        # pontos por time e maior/menor placar: só os 4 com jogo de playoff na semana (os seeds 1 e 2 folgam)
+        self.assertEqual(sorted(int(k.split(":")[2]) for k in mk if k.startswith("pts:")), [2, 8, 9, 10])
+        self.assertEqual(sorted(s["teams"][0] for s in mk["hi:15"]["sels"]), [2, 8, 9, 10])
+        self.assertAlmostEqual(sum(s["p"] for s in mk["hi:15"]["sels"]), 1.0, places=6)
+        self.assertEqual(sorted(s["teams"][0] for s in mk["champ"]["sels"]), [1, 2, 6, 8, 9, 10])
+        self.assertIn("sp:champ_seed12", mk)
+        self.assertNotIn("sp:champ_r1", mk)              # seria o mesmo mercado invertido
+        # finais impossíveis (mesmo lado da chave) não aparecem
+        exact = {s["id"] for s in mk["exact"]["sels"]}
+        self.assertIn("exact:1-6", exact)
+        self.assertNotIn("exact:8-10", exact)
+        self.assertNotIn("exact:2-9", exact)
+        self.assertNotIn("exact:1-8", exact)        # 1 pega o vencedor de 8x10 na semi
+        self.assertEqual(len(exact), 9)
+
+    def test_fifth_place_game_week16(self):
+        mk = self.markets(16)
+        games = {k: m["note"] for k, m in mk.items() if k.startswith("ml:")}
+        self.assertEqual(len(games), 3)
+        self.assertIn("playoff, disputa de 5º lugar", games.values())
+
+    def test_settlement_without_toilet(self):
+        w15 = {t: 100.0 for t in range(1, 13)}
+        w15.update({8: 120.0, 10: 90.0, 2: 85.0, 9: 110.0, 3: 160.0, 1: 150.0, 5: 40.0})
+        f = model.build_facts({15: w15}, self.pm, [], 15)
+        s = lambda i: model.settle_selection(i, f, self.seeds_s)  # noqa: E731
+        self.assertIsNone(f["toilet"]["loser"])
+        self.assertEqual(s("ml:15:8:10:8"), "ganhou")
+        self.assertEqual(s("hi:15:8"), "ganhou")        # 160 do time 3 e 150 do seed 1 (folga) não contam
+        self.assertEqual(s("lo:15:2"), "ganhou")        # 40 do time 5 (fora dos playoffs) não conta
+        self.assertEqual(s("sp:any_ge:15:140:y"), "perdeu")
+        self.assertEqual(s("sp:any_lt:15:70:y"), "perdeu")
+        self.assertEqual(s("champ:10"), "perdeu")
+        self.assertIsNone(s("champ:8"))
+        w16 = {t: 100.0 for t in range(1, 13)}
+        w16.update({1: 130.0, 8: 110.0, 6: 90.0, 9: 95.0, 10: 105.0, 2: 99.0})
+        w17 = {t: 100.0 for t in range(1, 13)}
+        w17.update({1: 121.0, 9: 118.0, 8: 101.0, 6: 102.0})
+        f = model.build_facts({15: w15, 16: w16, 17: w17}, self.pm, [], 15)
+        s = lambda i: model.settle_selection(i, f, self.seeds_s)  # noqa: E731
+        self.assertEqual(s("ml:16:10:2:10"), "ganhou")  # disputa de 5º
+        self.assertEqual(f["playoff"]["champion"], 1)
+        self.assertEqual(s("exact:1-9"), "ganhou")
+        self.assertEqual(s("third:6"), "ganhou")
+        self.assertEqual(s("final:6"), "perdeu")
+        self.assertEqual(s("sp:champ_seed12:y"), "ganhou")
+        self.assertEqual(s("sp:final_margin_lt:10:y"), "ganhou")
+        self.assertEqual(s("sp:champ_final_ge:120:y"), "ganhou")
 
 
 if __name__ == "__main__":

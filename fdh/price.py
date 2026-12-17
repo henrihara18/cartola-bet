@@ -1,4 +1,4 @@
-"""FDH Bet: busca dados no Sleeper, simula as chaves e regrava data/odds.json.
+"""Cartola Bet (base FDH Bet): busca dados no Sleeper, simula as chaves e regrava data/odds.json.
 
 Uso: python -m fdh.price [--print]
 """
@@ -23,7 +23,7 @@ ESPN_ABBR = {"WSH": "WAS"}
 
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "fdh-bet"})
+    req = urllib.request.Request(url, headers={"User-Agent": "cartola-bet"})
     with urllib.request.urlopen(req, timeout=40) as r:
         return json.loads(r.read().decode("utf-8"))
 
@@ -155,7 +155,8 @@ def main(argv=None):
         calc = sorted(rids, key=lambda t: (-wins[t], -reg_pts[t]))
         if calc != [r["roster_id"] for r in sl]:
             print("nota: classificação recalculada pelos placares de /matchups difere da oficial do Sleeper; usando a oficial.", file=sys.stderr)
-    tm = model.toilet_bracket({s: t for t, s in seeds.items()})
+    # A Cartola não tem toilet bowl: só a chave dos playoffs ("toilet": false no config.json)
+    tm = model.toilet_bracket({s: t for t, s in seeds.items()}) if cfg.get("toilet", True) else []
     facts = model.build_facts(week_scores, pm, tm, start)
     season_mean = model.shrunk_means(points, cfg["model"]["shrink_weeks"])
 
@@ -268,6 +269,9 @@ def main(argv=None):
                     mu = exp[t] if w == cw else season_mean[t]
                     sd = mc["sd"] * (share[t] ** 0.5 if w == cw else 1.0)   # só o que falta jogar varia
                     S[:, r, col[t]] = rng.normal(mu, sd, mc["sims"])
+        if not tm:
+            # sem toilet, a tabela de pontos esperados mostra só quem está nos playoffs
+            out["teams"] = {k: v for k, v in out["teams"].items() if seeds[int(k)] <= n_playoff}
         ctx = {"week": cw, "start_week": start, "names": names, "seeds": seeds, "S": S, "col": col, "pm": pm, "tm": tm,
                "psim": model.simulate_bracket(pm, S, col), "tsim": model.simulate_bracket(tm, S, col),
                "n_playoff": n_playoff, "closes": {"week": week_close, "team": team_close}}
@@ -295,7 +299,7 @@ def main(argv=None):
 
 
 def print_odds(out):
-    print(f"FDH Bet | semana {out['week']} | {out['updated_at']} | fonte: {out['projection_source']}")
+    print(f"Cartola Bet | semana {out['week']} | {out['updated_at']} | fonte: {out['projection_source']}")
     print("\nPontos esperados (titulares):")
     for t in sorted(out["teams"].values(), key=lambda t: t["seed"]):
         extra = []

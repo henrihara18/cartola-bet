@@ -1,6 +1,8 @@
-# FDH Bet
+# Cartola Bet
 
-Odds dos playoffs e do toilet bowl da liga Fantasy do Henry (Sleeper). Brincadeira entre amigos:
+Odds dos playoffs da liga Cartola (Sleeper). Mesmo código e mesmas regras do FDH Bet (Fantasy do Henry),
+com `"toilet": false` no `config.json`: a liga não tem toilet bowl, então só existem mercados dos times
+que estão nos playoffs (6 times; seeds 1 e 2 folgam na 1ª rodada; tem disputa de 3º e de 5º lugar). Brincadeira entre amigos:
 nada é apostado no site. A pessoa monta o bilhete, manda no WhatsApp e a aposta só vale depois de
 confirmada e gravada em `data/bets.json`.
 
@@ -21,7 +23,7 @@ confirmada e gravada em `data/bets.json`.
 python -m fdh.price --print          # recalcula e mostra as odds
 python -m fdh.bets check CODIGO      # confere um bilhete contra as odds atuais, sem gravar
 python -m fdh.bets confirm CODIGO [--odds atual|bilhete] [--apelido NOME]
-python -m fdh.bets mk --tipo S --valor 20 --apelido NOME champ:7     # gera código a partir de uma descrição
+python -m fdh.bets mk --tipo S --valor 20 --apelido NOME champ:1     # gera código a partir de uma descrição
 python -m fdh.bets settle            # liquida o que já tem resultado
 python -m fdh.bets placar
 python -m unittest discover -s tests
@@ -40,6 +42,9 @@ python -m unittest discover -s tests
 - Um mercado de jogo fecha no primeiro kickoff da NFL com titular de um dos dois times. Maior/menor
   placar, especiais e longo prazo fecham no primeiro kickoff da semana e reabrem quando a rodada termina.
 - Seeds: classificação oficial do Sleeper (vitórias, depois pontos), congelada quando os playoffs começam.
+- Sem toilet: pontos por time, maior/menor placar e "algum time faz X" só consideram os times com jogo de
+  playoff naquela semana (quem folga ou está fora dos playoffs não entra nem na liquidação).
+- Código do bilhete começa com `CTL-` (o do FDH Bet é `FDH-`), para um não ser confirmado no outro.
 
 ## Regras de `bets.json`
 
@@ -54,7 +59,7 @@ e o PIN para `vercel/api/bet.js`, que valida (PIN, limite, mercado aberto, odd i
 
 - Projeto na Vercel com **Root Directory = `vercel`**.
 - Variáveis de ambiente: `GH_TOKEN` (token fine-grained, Contents: Read and write, só neste repositório),
-  `GH_REPO` (`henrihara18/fdh-bet`), `PINS` (JSON `{"pin": "apelido"}`), `ALLOW_ORIGIN` (`https://henrihara18.github.io`).
+  `GH_REPO` (`henrihara18/cartola-bet`), `PINS` (JSON `{"pin": "apelido"}`), `ALLOW_ORIGIN` (`https://henrihara18.github.io`).
 - Se a odd mudou, o bilhete é recusado e o site mostra a odd nova. Enquanto a Action não reprecifica
   depois de uma aposta (cerca de 1 minuto), novas apostas são recusadas com aviso para tentar de novo.
 - Com `api_url` vazio, o site volta ao bilhete por WhatsApp.

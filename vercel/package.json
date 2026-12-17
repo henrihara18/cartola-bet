@@ -1,5 +1,5 @@
 {
-  "name": "fdh-bet-api",
+  "name": "cartola-bet-api",
   "private": true,
   "engines": { "node": ">=20" }
 }

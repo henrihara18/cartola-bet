@@ -1,4 +1,4 @@
-"""FDH Bet: confirmação e liquidação de apostas (data/bets.json é a única fonte de verdade).
+"""Cartola Bet: confirmação e liquidação de apostas (data/bets.json é a única fonte de verdade).
 
   python -m fdh.bets check CODIGO                 confere o bilhete contra as odds atuais (não grava)
   python -m fdh.bets confirm CODIGO [--odds atual|bilhete] [--apelido NOME]

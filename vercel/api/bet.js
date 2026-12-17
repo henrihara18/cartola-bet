@@ -1,11 +1,11 @@
 "use strict";
-// POST /api/bet  { code: "FDH-...", pin: "123456" }
+// POST /api/bet  { code: "CTL-...", pin: "123456" }
 // Valida o bilhete contra data/odds.json do repositório e grava em data/bets.json (commit pela API do GitHub).
 // O commit dispara a Action, que reprecifica e publica.
 //
 // Variáveis de ambiente (painel da Vercel):
 //   GH_TOKEN      token fine-grained do GitHub com "Contents: Read and write" só neste repositório
-//   GH_REPO       ex.: henrihara18/fdh-bet
+//   GH_REPO       ex.: henrihara18/cartola-bet
 //   PINS          JSON {"pin": "apelido", ...}, ex.: {"482913": "beto", "771204": "uri"}
 //   ALLOW_ORIGIN  ex.: https://henrihara18.github.io
 
@@ -20,7 +20,7 @@ async function gh(path, opts = {}) {
       Authorization: `Bearer ${process.env.GH_TOKEN}`,
       Accept: "application/vnd.github+json",
       "X-GitHub-Api-Version": "2022-11-28",
-      "User-Agent": "fdh-bet",
+      "User-Agent": "cartola-bet",
       ...(opts.headers || {}),
     },
   });
