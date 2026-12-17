@@ -53,6 +53,69 @@
    "rodada": null,
    "retorno": null,
    "origem": "site"
+  },
+  {
+   "id": "B003",
+   "apelido": "Yuri",
+   "tipo": "simples",
+   "valor": 50,
+   "odd": 1.94,
+   "pernas": [
+    {
+     "id": "ml:15:2:9:9",
+     "desc": "RaphaMansur x SUZAO · Vencedor: SUZAO",
+     "odd": 1.94,
+     "status": "aberta"
+    }
+   ],
+   "status": "confirmada",
+   "criada_em": "2026-12-17T18:56:38Z",
+   "liquidada_em": null,
+   "rodada": null,
+   "retorno": null,
+   "origem": "site"
+  },
+  {
+   "id": "B004",
+   "apelido": "Yuri",
+   "tipo": "simples",
+   "valor": 50,
+   "odd": 1.82,
+   "pernas": [
+    {
+     "id": "pts:15:1:u:105.5",
+     "desc": "fredades: Under 105,5",
+     "odd": 1.82,
+     "status": "aberta"
+    }
+   ],
+   "status": "confirmada",
+   "criada_em": "2026-12-17T18:56:38Z",
+   "liquidada_em": null,
+   "rodada": null,
+   "retorno": null,
+   "origem": "site"
+  },
+  {
+   "id": "B005",
+   "apelido": "Yuri",
+   "tipo": "simples",
+   "valor": 50,
+   "odd": 1.98,
+   "pernas": [
+    {
+     "id": "sp:champ_seed12:y",
+     "desc": "Campeão é seed 1 ou 2 (fredades ou urimus): Sim",
+     "odd": 1.98,
+     "status": "aberta"
+    }
+   ],
+   "status": "confirmada",
+   "criada_em": "2026-12-17T18:56:38Z",
+   "liquidada_em": null,
+   "rodada": null,
+   "retorno": null,
+   "origem": "site"
   }
  ]
 }
