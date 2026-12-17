@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T18:04:37Z",
+ "updated_at": "2026-12-17T18:18:23Z",
  "season": 2026,
  "week": 15,
  "league": "Cartola 2024",
@@ -1080,6 +1080,74 @@
    "open": true
   },
   {
+   "id": "pts:15:1",
+   "kind": "pts",
+   "section": "Semana 15: pontos por time",
+   "title": "fredades",
+   "group": null,
+   "note": null,
+   "closes_at": "2026-12-18T01:15:00Z",
+   "sels": [
+    {
+     "id": "pts:15:1:o:105.5",
+     "label": "Over 105,5",
+     "p": 0.4911,
+     "teams": [
+      1
+     ],
+     "groups": [],
+     "odd": 1.88,
+     "prev": null
+    },
+    {
+     "id": "pts:15:1:u:105.5",
+     "label": "Under 105,5",
+     "p": 0.5089,
+     "teams": [
+      1
+     ],
+     "groups": [],
+     "odd": 1.81,
+     "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "pts:15:6",
+   "kind": "pts",
+   "section": "Semana 15: pontos por time",
+   "title": "urimus",
+   "group": null,
+   "note": null,
+   "closes_at": "2026-12-18T01:15:00Z",
+   "sels": [
+    {
+     "id": "pts:15:6:o:100.5",
+     "label": "Over 100,5",
+     "p": 0.5087,
+     "teams": [
+      6
+     ],
+     "groups": [],
+     "odd": 1.82,
+     "prev": null
+    },
+    {
+     "id": "pts:15:6:u:100.5",
+     "label": "Under 100,5",
+     "p": 0.4913,
+     "teams": [
+      6
+     ],
+     "groups": [],
+     "odd": 1.88,
+     "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
    "id": "pts:15:9",
    "kind": "pts",
    "section": "Semana 15: pontos por time",
@@ -1219,62 +1287,88 @@
    "id": "hi:15",
    "kind": "hi",
    "section": "Semana 15: maior e menor placar",
-   "title": "Maior placar da rodada (entre os 4 times com jogo de playoff)",
+   "title": "Maior placar da rodada (entre os 6 times dos playoffs)",
    "group": null,
    "note": null,
    "closes_at": "2026-12-18T01:15:00Z",
    "sels": [
     {
+     "id": "hi:15:1",
+     "label": "fredades",
+     "p": 0.1575,
+     "teams": [
+      1
+     ],
+     "groups": [
+      "hi:15"
+     ],
+     "odd": 5.87,
+     "prev": null
+    },
+    {
+     "id": "hi:15:6",
+     "label": "urimus",
+     "p": 0.1186,
+     "teams": [
+      6
+     ],
+     "groups": [
+      "hi:15"
+     ],
+     "odd": 7.8,
+     "prev": null
+    },
+    {
      "id": "hi:15:9",
      "label": "SUZAO",
-     "p": 0.2089,
+     "p": 0.1483,
      "teams": [
       9
      ],
      "groups": [
       "hi:15"
      ],
-     "odd": 4.43,
-     "prev": null
+     "odd": 6.24,
+     "prev": 4.43
     },
     {
      "id": "hi:15:8",
      "label": "akalim",
-     "p": 0.159,
+     "p": 0.1098,
      "teams": [
       8
      ],
      "groups": [
       "hi:15"
      ],
-     "odd": 5.82,
-     "prev": null
+     "odd": 8.43,
+     "prev": 5.82
     },
     {
      "id": "hi:15:10",
      "label": "RZabo",
-     "p": 0.3977,
+     "p": 0.2978,
      "teams": [
       10
      ],
      "groups": [
       "hi:15"
      ],
-     "odd": 2.32,
-     "prev": null
+     "odd": 3.1,
+     "prev": 2.32
     },
     {
      "id": "hi:15:2",
      "label": "RaphaMansur",
-     "p": 0.2345,
+     "p": 0.168,
      "teams": [
       2
      ],
      "groups": [
       "hi:15"
      ],
-     "odd": 3.94,
-     "prev": null
+     "odd": 5.5,
+     "prev": 3.94
     }
    ],
    "open": true
@@ -1283,62 +1377,88 @@
    "id": "lo:15",
    "kind": "lo",
    "section": "Semana 15: maior e menor placar",
-   "title": "Menor placar da rodada (entre os 4 times com jogo de playoff)",
+   "title": "Menor placar da rodada (entre os 6 times dos playoffs)",
    "group": null,
    "note": null,
    "closes_at": "2026-12-18T01:15:00Z",
    "sels": [
     {
+     "id": "lo:15:1",
+     "label": "fredades",
+     "p": 0.1602,
+     "teams": [
+      1
+     ],
+     "groups": [
+      "lo:15"
+     ],
+     "odd": 5.77,
+     "prev": null
+    },
+    {
+     "id": "lo:15:6",
+     "label": "urimus",
+     "p": 0.2129,
+     "teams": [
+      6
+     ],
+     "groups": [
+      "lo:15"
+     ],
+     "odd": 4.34,
+     "prev": null
+    },
+    {
      "id": "lo:15:9",
      "label": "SUZAO",
-     "p": 0.2742,
+     "p": 0.1729,
      "teams": [
       9
      ],
      "groups": [
       "lo:15"
      ],
-     "odd": 3.37,
-     "prev": null
+     "odd": 5.35,
+     "prev": 3.37
     },
     {
      "id": "lo:15:8",
      "label": "akalim",
-     "p": 0.3469,
+     "p": 0.2245,
      "teams": [
       8
      ],
      "groups": [
       "lo:15"
      ],
-     "odd": 2.66,
-     "prev": null
+     "odd": 4.12,
+     "prev": 2.66
     },
     {
      "id": "lo:15:10",
      "label": "RZabo",
-     "p": 0.1342,
+     "p": 0.0774,
      "teams": [
       10
      ],
      "groups": [
       "lo:15"
      ],
-     "odd": 6.89,
-     "prev": null
+     "odd": 11.96,
+     "prev": 6.89
     },
     {
      "id": "lo:15:2",
      "label": "RaphaMansur",
-     "p": 0.2446,
+     "p": 0.152,
      "teams": [
       2
      ],
      "groups": [
       "lo:15"
      ],
-     "odd": 3.78,
-     "prev": null
+     "odd": 6.09,
+     "prev": 3.78
     }
    ],
    "open": true
@@ -1755,7 +1875,7 @@
    "id": "sp:any_ge:15:140",
    "kind": "sp",
    "section": "Especiais",
-   "title": "Algum time com jogo de playoff faz 140+ na semana 15",
+   "title": "Algum time dos playoffs faz 140+ na semana 15",
    "group": null,
    "note": null,
    "closes_at": "2026-12-18T01:15:00Z",
@@ -1763,24 +1883,24 @@
     {
      "id": "sp:any_ge:15:140:y",
      "label": "Sim",
-     "p": 0.2484,
+     "p": 0.3173,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 3.72,
-     "prev": null
+     "odd": 2.91,
+     "prev": 3.72
     },
     {
      "id": "sp:any_ge:15:140:n",
      "label": "Não",
-     "p": 0.7516,
+     "p": 0.6827,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 1.23,
-     "prev": null
+     "odd": 1.35,
+     "prev": 1.23
     }
    ],
    "open": true
@@ -1789,7 +1909,7 @@
    "id": "sp:any_ge:15:150",
    "kind": "sp",
    "section": "Especiais",
-   "title": "Algum time com jogo de playoff faz 150+ na semana 15",
+   "title": "Algum time dos playoffs faz 150+ na semana 15",
    "group": null,
    "note": null,
    "closes_at": "2026-12-18T01:15:00Z",
@@ -1797,24 +1917,24 @@
     {
      "id": "sp:any_ge:15:150:y",
      "label": "Sim",
-     "p": 0.1025,
+     "p": 0.1322,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 9.02,
-     "prev": null
+     "odd": 7.0,
+     "prev": 9.02
     },
     {
      "id": "sp:any_ge:15:150:n",
      "label": "Não",
-     "p": 0.8975,
+     "p": 0.8678,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 1.03,
-     "prev": null
+     "odd": 1.06,
+     "prev": 1.03
     }
    ],
    "open": true
@@ -1823,7 +1943,7 @@
    "id": "sp:any_lt:15:70",
    "kind": "sp",
    "section": "Especiais",
-   "title": "Algum time com jogo de playoff faz menos de 70 na semana 15",
+   "title": "Algum time dos playoffs faz menos de 70 na semana 15",
    "group": null,
    "note": null,
    "closes_at": "2026-12-18T01:15:00Z",
@@ -1831,24 +1951,24 @@
     {
      "id": "sp:any_lt:15:70:y",
      "label": "Sim",
-     "p": 0.2027,
+     "p": 0.3068,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 4.56,
-     "prev": null
+     "odd": 3.01,
+     "prev": 4.56
     },
     {
      "id": "sp:any_lt:15:70:n",
      "label": "Não",
-     "p": 0.7973,
+     "p": 0.6932,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 1.16,
-     "prev": null
+     "odd": 1.33,
+     "prev": 1.16
     }
    ],
    "open": true
@@ -1857,7 +1977,7 @@
    "id": "sp:any_lt:15:60",
    "kind": "sp",
    "section": "Especiais",
-   "title": "Algum time com jogo de playoff faz menos de 60 na semana 15",
+   "title": "Algum time dos playoffs faz menos de 60 na semana 15",
    "group": null,
    "note": null,
    "closes_at": "2026-12-18T01:15:00Z",
@@ -1865,24 +1985,24 @@
     {
      "id": "sp:any_lt:15:60:y",
      "label": "Sim",
-     "p": 0.0793,
+     "p": 0.126,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 11.67,
-     "prev": null
+     "odd": 7.35,
+     "prev": 11.67
     },
     {
      "id": "sp:any_lt:15:60:n",
      "label": "Não",
-     "p": 0.9207,
+     "p": 0.874,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 1.01,
-     "prev": null
+     "odd": 1.05,
+     "prev": 1.01
     }
    ],
    "open": true
@@ -2018,7 +2138,11 @@
      2,
      9
     ],
-    "toilet": []
+    "toilet": [],
+    "bye": [
+     1,
+     6
+    ]
    }
   },
   "pool": "games"

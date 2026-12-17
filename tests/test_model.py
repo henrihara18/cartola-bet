@@ -403,9 +403,9 @@ class CartolaNoToilet(unittest.TestCase):
         self.assertFalse([k for k in mk if k.split(":")[0] in ("tloser", "tfinal", "texact")])
         self.assertFalse([k for k in mk if "toilet" in k])
         self.assertEqual(sorted(k for k in mk if k.startswith("ml:")), ["ml:15:2:9", "ml:15:8:10"])
-        # pontos por time e maior/menor placar: só os 4 com jogo de playoff na semana (os seeds 1 e 2 folgam)
-        self.assertEqual(sorted(int(k.split(":")[2]) for k in mk if k.startswith("pts:")), [2, 8, 9, 10])
-        self.assertEqual(sorted(s["teams"][0] for s in mk["hi:15"]["sels"]), [2, 8, 9, 10])
+        # pontos por time e maior/menor placar: os 6 dos playoffs (os seeds 1 e 2 folgam, mas entram)
+        self.assertEqual(sorted(int(k.split(":")[2]) for k in mk if k.startswith("pts:")), [1, 2, 6, 8, 9, 10])
+        self.assertEqual(sorted(s["teams"][0] for s in mk["hi:15"]["sels"]), [1, 2, 6, 8, 9, 10])
         self.assertAlmostEqual(sum(s["p"] for s in mk["hi:15"]["sels"]), 1.0, places=6)
         self.assertEqual(sorted(s["teams"][0] for s in mk["champ"]["sels"]), [1, 2, 6, 8, 9, 10])
         self.assertIn("sp:champ_seed12", mk)
@@ -431,9 +431,11 @@ class CartolaNoToilet(unittest.TestCase):
         s = lambda i: model.settle_selection(i, f, self.seeds_s)  # noqa: E731
         self.assertIsNone(f["toilet"]["loser"])
         self.assertEqual(s("ml:15:8:10:8"), "ganhou")
-        self.assertEqual(s("hi:15:8"), "ganhou")        # 160 do time 3 e 150 do seed 1 (folga) não contam
+        self.assertEqual(s("hi:15:1"), "ganhou")        # 150 do seed 1 (folga) conta; 160 do time 3 (fora) não
+        self.assertEqual(s("hi:15:8"), "perdeu")
         self.assertEqual(s("lo:15:2"), "ganhou")        # 40 do time 5 (fora dos playoffs) não conta
-        self.assertEqual(s("sp:any_ge:15:140:y"), "perdeu")
+        self.assertEqual(s("sp:any_ge:15:140:y"), "ganhou")
+        self.assertEqual(s("sp:any_ge:15:155:y"), "perdeu")
         self.assertEqual(s("sp:any_lt:15:70:y"), "perdeu")
         self.assertEqual(s("champ:10"), "perdeu")
         self.assertIsNone(s("champ:8"))
@@ -444,6 +446,8 @@ class CartolaNoToilet(unittest.TestCase):
         f = model.build_facts({15: w15, 16: w16, 17: w17}, self.pm, [], 15)
         s = lambda i: model.settle_selection(i, f, self.seeds_s)  # noqa: E731
         self.assertEqual(s("ml:16:10:2:10"), "ganhou")  # disputa de 5º
+        self.assertEqual(sorted(f["round_teams"]["17"]["playoff"]), [1, 6, 8, 9])   # semana 17: final e 3º, ninguém folga
+        self.assertEqual(f["round_teams"]["17"]["bye"], [])
         self.assertEqual(f["playoff"]["champion"], 1)
         self.assertEqual(s("exact:1-9"), "ganhou")
         self.assertEqual(s("third:6"), "ganhou")

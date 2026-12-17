@@ -98,6 +98,11 @@ def resolve_bracket(matches, scores_by_round):
     return res
 
 
+def bye_teams(matches, r):
+    """Times que folgam na rodada r: já estão fixos num jogo de rodada posterior (ex.: seeds 1 e 2 na 1ª)."""
+    return [t for g in matches if g["r"] > r for t in (g["t1"], g["t2"]) if t]
+
+
 def final_match(matches, p=1):
     last = max(g["r"] for g in matches)
     return next(g["m"] for g in matches if g["r"] == last and g["p"] == p)
@@ -346,8 +351,9 @@ def build_markets(ctx, cfg):
                 sels.append(_sel(f"mg:{gk}:{lo}-{hi}", lab, ((ad >= lo) & (ad < hi)).mean()))
         add(f"mg:{gk}", "mg", sec, "Margem de vitória (pontos)", sels, cl, grp, note)
 
-    # ---- pontos por time (sem toilet: só os times com jogo de playoff na semana)
-    wrids = rids if has_toilet else [t for t in rids if any(t in (a, b) for a, b, _, _ in games)]
+    # ---- pontos por time (sem toilet: só os times com jogo de playoff na semana e os que folgam nela)
+    byes = bye_teams(ctx["pm"], r)
+    wrids = rids if has_toilet else [t for t in rids if t in byes or any(t in (a, b) for a, b, _, _ in games)]
     sec = f"Semana {w}: pontos por time"
     for t in wrids:
         x = Sw[:, col[t]]
@@ -362,7 +368,7 @@ def build_markets(ctx, cfg):
     Sww = Sw[:, wcols]
     hi_counts = np.bincount(Sww.argmax(axis=1), minlength=len(wcols)) / len(Sw)
     lo_counts = np.bincount(Sww.argmin(axis=1), minlength=len(wcols)) / len(Sw)
-    quem = f"entre os {len(wrids)} times" + ("" if has_toilet else " com jogo de playoff")
+    quem = f"entre os {len(wrids)} times" + ("" if has_toilet else " dos playoffs")
     if len(wrids) > 2:
         add(f"hi:{w}", "hi", sec, f"Maior placar da rodada ({quem})",
             [_sel(f"hi:{w}:{t}", names[t], hi_counts[i]) for i, t in enumerate(wrids)], week_close)
@@ -414,7 +420,7 @@ def build_markets(ctx, cfg):
         add(f"sp:{key}", "sp", sec, title, [_sel(f"sp:{key}:y", "Sim", p), _sel(f"sp:{key}:n", "Não", 1 - p)], week_close)
 
     mx, mn = Sww.max(axis=1), Sww.min(axis=1)
-    alg = "Algum time" if has_toilet else "Algum time com jogo de playoff"
+    alg = "Algum time" if has_toilet else "Algum time dos playoffs"
     for x in sp["any_ge"]:
         yn(f"any_ge:{w}:{x}", f"{alg} faz {x}+ na semana {w}", (mx >= x).mean())
     for x in sp["any_lt"]:
@@ -546,7 +552,9 @@ def build_facts(scores_by_week, pm, tm, start_week):
     for name, res in (("playoff", pr), ("toilet", tr)):
         for g in res.values():
             if g["a"] is not None and g["b"] is not None:
-                rounds.setdefault(str(g["r"] + start_week - 1), {"playoff": [], "toilet": []})[name] += [g["a"], g["b"]]
+                rounds.setdefault(str(g["r"] + start_week - 1), {"playoff": [], "toilet": [], "bye": []})[name] += [g["a"], g["b"]]
+    for w, rt in rounds.items():
+        rt["bye"] = bye_teams(pm, int(w) - start_week + 1)
     return {
         "scores": {str(w): {str(t): p for t, p in sc.items()} for w, sc in scores_by_week.items()},
         "final_week": max(g["r"] for g in pm) + start_week - 1,
@@ -565,7 +573,7 @@ def week_values(facts, week):
     if facts.get("pool", "all") == "all":
         return list(sc.values())
     rt = facts["round_teams"].get(str(week), {})
-    return [sc[str(t)] for t in rt.get("playoff", []) + rt.get("toilet", [])]
+    return [sc[str(t)] for t in rt.get("playoff", []) + rt.get("toilet", []) + rt.get("bye", [])]
 
 
 def _wl(cond):
