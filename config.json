@@ -77,6 +77,6 @@
   },
   "freeze": false,
   "suspended": false,
-  "api_url": "",
+  "api_url": "https://cartola-bet-vercel.vercel.app/api/bet",
   "max_multi_legs": 4
 }
