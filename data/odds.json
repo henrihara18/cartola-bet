@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T18:36:49Z",
+ "updated_at": "2026-12-17T18:51:26Z",
  "season": 2026,
  "week": 15,
  "league": "Cartola 2024",
@@ -244,7 +244,7 @@
    "feito": 0,
    "jogaram": 0,
    "faltam": 8,
-   "exp_escalado": 102.1,
+   "exp_escalado": 101.3,
    "starters": [
     {
      "id": "8183",
@@ -345,10 +345,12 @@
    ],
    "flags": [],
    "entram": [
+    "Sam LaPorta",
     "Josh Williams"
    ],
    "saem": [
-    "Caleb Douglas"
+    "Caleb Douglas",
+    "Kyle Pitts Sr."
    ],
    "manuais": [],
    "proj": 102.5
@@ -799,8 +801,8 @@
      "groups": [
       "g:15:8:10"
      ],
-     "odd": 1.83,
-     "prev": null
+     "odd": 1.9,
+     "prev": 1.83
     },
     {
      "id": "tot:15:8:10:u:214.5",
@@ -813,8 +815,8 @@
      "groups": [
       "g:15:8:10"
      ],
-     "odd": 1.86,
-     "prev": 1.87
+     "odd": 1.8,
+     "prev": 1.86
     }
    ],
    "open": true
@@ -987,8 +989,8 @@
      "groups": [
       "g:15:2:9"
      ],
-     "odd": 1.83,
-     "prev": null
+     "odd": 1.77,
+     "prev": 1.83
     },
     {
      "id": "tot:15:2:9:u:209.5",
@@ -1001,8 +1003,8 @@
      "groups": [
       "g:15:2:9"
      ],
-     "odd": 1.86,
-     "prev": 1.87
+     "odd": 1.93,
+     "prev": 1.86
     }
    ],
    "open": true
@@ -1126,8 +1128,8 @@
       6
      ],
      "groups": [],
-     "odd": 1.88,
-     "prev": null
+     "odd": 1.81,
+     "prev": 1.88
     },
     {
      "id": "pts:15:6:u:101.5",
@@ -1137,8 +1139,8 @@
       6
      ],
      "groups": [],
-     "odd": 1.82,
-     "prev": null
+     "odd": 1.88,
+     "prev": 1.82
     }
    ],
    "open": true
