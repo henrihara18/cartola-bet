@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T22:57:17Z",
+ "updated_at": "2026-12-19T01:53:57Z",
  "season": 2026,
  "week": 15,
  "league": "Cartola 2024",
@@ -128,18 +128,18 @@
   "2": {
    "name": "RaphaMansur",
    "seed": 6,
-   "exp": 106.8,
+   "exp": 106.7,
    "feito": 0,
    "jogaram": 0,
    "faltam": 8,
-   "exp_escalado": 111.1,
+   "exp_escalado": 110.9,
    "starters": [
     {
      "id": "11560",
      "name": "Caleb Williams",
      "pos": "QB",
      "team": "CHI",
-     "proj": 18.4,
+     "proj": 18.2,
      "flag": null,
      "status": null,
      "manual": false,
@@ -175,7 +175,7 @@
      "name": "DJ Moore",
      "pos": "WR",
      "team": "BUF",
-     "proj": 12.1,
+     "proj": 12.2,
      "flag": null,
      "status": null,
      "manual": false,
@@ -187,7 +187,7 @@
      "name": "Luther Burden III",
      "pos": "WR",
      "team": "CHI",
-     "proj": 11.6,
+     "proj": 11.5,
      "flag": null,
      "status": null,
      "manual": false,
@@ -235,7 +235,7 @@
    "entram": [],
    "saem": [],
    "manuais": [],
-   "proj": 111.1
+   "proj": 110.9
   },
   "6": {
    "name": "urimus",
@@ -367,7 +367,7 @@
      "name": "Josh Allen",
      "pos": "QB",
      "team": "BUF",
-     "proj": 22.9,
+     "proj": 23.0,
      "flag": null,
      "status": null,
      "manual": false,
@@ -451,7 +451,7 @@
      "name": "D'Andre Swift",
      "pos": "RB",
      "team": "CHI",
-     "proj": 12.2,
+     "proj": 12.1,
      "flag": null,
      "status": null,
      "manual": false,
@@ -468,11 +468,11 @@
   "9": {
    "name": "SUZAO",
    "seed": 3,
-   "exp": 103.8,
+   "exp": 103.7,
    "feito": 0,
    "jogaram": 0,
    "faltam": 8,
-   "exp_escalado": 106.4,
+   "exp_escalado": 108.1,
    "starters": [
     {
      "id": "4046",
@@ -551,7 +551,7 @@
      "name": "Rome Odunze",
      "pos": "WR",
      "team": "CHI",
-     "proj": 11.9,
+     "proj": 11.8,
      "flag": null,
      "status": null,
      "manual": false,
@@ -572,23 +572,19 @@
     }
    ],
    "flags": [],
-   "entram": [
-    "Patrick Mahomes"
-   ],
-   "saem": [
-    "Sam Darnold"
-   ],
+   "entram": [],
+   "saem": [],
    "manuais": [],
-   "proj": 108.2
+   "proj": 108.1
   },
   "10": {
    "name": "RZabo",
    "seed": 5,
-   "exp": 110.3,
+   "exp": 110.4,
    "feito": 2.3,
    "jogaram": 1,
    "faltam": 7,
-   "exp_escalado": 114.9,
+   "exp_escalado": 115.0,
    "starters": [
     {
      "id": "1479",
@@ -643,7 +639,7 @@
      "name": "Jaxon Smith-Njigba",
      "pos": "WR",
      "team": "SEA",
-     "proj": 20.4,
+     "proj": 20.5,
      "flag": null,
      "status": null,
      "manual": false,
@@ -695,7 +691,7 @@
     "RJ Harvey"
    ],
    "manuais": [],
-   "proj": 116.1
+   "proj": 116.2
   }
  },
  "markets": [
@@ -711,7 +707,7 @@
     {
      "id": "ml:15:8:10:8",
      "label": "akalim",
-     "p": 0.3876,
+     "p": 0.3868,
      "teams": [
       8,
       10
@@ -719,13 +715,13 @@
      "groups": [
       "g:15:8:10"
      ],
-     "odd": 2.38,
-     "prev": 2.48
+     "odd": 2.39,
+     "prev": 2.38
     },
     {
      "id": "ml:15:8:10:10",
      "label": "RZabo",
-     "p": 0.6124,
+     "p": 0.6132,
      "teams": [
       8,
       10
@@ -751,7 +747,7 @@
     {
      "id": "hc:15:8:10:10:-8.5",
      "label": "RZabo −8,5",
-     "p": 0.5032,
+     "p": 0.5039,
      "teams": [
       8,
       10
@@ -759,13 +755,13 @@
      "groups": [
       "g:15:8:10"
      ],
-     "odd": 1.84,
-     "prev": null
+     "odd": 1.83,
+     "prev": 1.84
     },
     {
      "id": "hc:15:8:10:8:+8.5",
      "label": "akalim +8,5",
-     "p": 0.4968,
+     "p": 0.4961,
      "teams": [
       8,
       10
@@ -791,7 +787,7 @@
     {
      "id": "tot:15:8:10:o:212.5",
      "label": "Over 212,5",
-     "p": 0.4946,
+     "p": 0.4953,
      "teams": [
       8,
       10
@@ -805,7 +801,7 @@
     {
      "id": "tot:15:8:10:u:212.5",
      "label": "Under 212,5",
-     "p": 0.5054,
+     "p": 0.5047,
      "teams": [
       8,
       10
@@ -845,7 +841,7 @@
     {
      "id": "mg:15:8:10:10-25",
      "label": "De 10 a 25",
-     "p": 0.3219,
+     "p": 0.3218,
      "teams": [
       8,
       10
@@ -859,7 +855,7 @@
     {
      "id": "mg:15:8:10:25-40",
      "label": "De 25 a 40",
-     "p": 0.2244,
+     "p": 0.2242,
      "teams": [
       8,
       10
@@ -873,7 +869,7 @@
     {
      "id": "mg:15:8:10:40-",
      "label": "Mais de 40",
-     "p": 0.2077,
+     "p": 0.208,
      "teams": [
       8,
       10
@@ -899,7 +895,7 @@
     {
      "id": "ml:15:2:9:2",
      "label": "RaphaMansur",
-     "p": 0.5372,
+     "p": 0.5365,
      "teams": [
       2,
       9
@@ -913,7 +909,7 @@
     {
      "id": "ml:15:2:9:9",
      "label": "SUZAO",
-     "p": 0.4628,
+     "p": 0.4635,
      "teams": [
       2,
       9
@@ -939,7 +935,7 @@
     {
      "id": "hc:15:2:9:2:-2.5",
      "label": "RaphaMansur −2,5",
-     "p": 0.5058,
+     "p": 0.5051,
      "teams": [
       2,
       9
@@ -953,7 +949,7 @@
     {
      "id": "hc:15:2:9:9:+2.5",
      "label": "SUZAO +2,5",
-     "p": 0.4942,
+     "p": 0.4949,
      "teams": [
       2,
       9
@@ -979,7 +975,7 @@
     {
      "id": "tot:15:2:9:o:210.5",
      "label": "Over 210,5",
-     "p": 0.5003,
+     "p": 0.4985,
      "teams": [
       2,
       9
@@ -993,7 +989,7 @@
     {
      "id": "tot:15:2:9:u:210.5",
      "label": "Under 210,5",
-     "p": 0.4997,
+     "p": 0.5015,
      "teams": [
       2,
       9
@@ -1019,7 +1015,7 @@
     {
      "id": "mg:15:2:9:0-10",
      "label": "Até 10",
-     "p": 0.2492,
+     "p": 0.2493,
      "teams": [
       2,
       9
@@ -1047,7 +1043,7 @@
     {
      "id": "mg:15:2:9:25-40",
      "label": "De 25 a 40",
-     "p": 0.2237,
+     "p": 0.2236,
      "teams": [
       2,
       9
@@ -1055,8 +1051,8 @@
      "groups": [
       "g:15:2:9"
      ],
-     "odd": 4.13,
-     "prev": 4.14
+     "odd": 4.14,
+     "prev": 4.13
     },
     {
      "id": "mg:15:2:9:40-",
@@ -1155,7 +1151,7 @@
     {
      "id": "pts:15:9:o:103.5",
      "label": "Over 103,5",
-     "p": 0.5054,
+     "p": 0.5044,
      "teams": [
       9
      ],
@@ -1166,13 +1162,13 @@
     {
      "id": "pts:15:9:u:103.5",
      "label": "Under 103,5",
-     "p": 0.4946,
+     "p": 0.4956,
      "teams": [
       9
      ],
      "groups": [],
-     "odd": 1.87,
-     "prev": 1.88
+     "odd": 1.86,
+     "prev": 1.87
     }
    ],
    "open": true
@@ -1223,7 +1219,7 @@
     {
      "id": "pts:15:10:o:110.5",
      "label": "Over 110,5",
-     "p": 0.4968,
+     "p": 0.4978,
      "teams": [
       10
      ],
@@ -1234,7 +1230,7 @@
     {
      "id": "pts:15:10:u:110.5",
      "label": "Under 110,5",
-     "p": 0.5032,
+     "p": 0.5022,
      "teams": [
       10
      ],
@@ -1257,7 +1253,7 @@
     {
      "id": "pts:15:2:o:106.5",
      "label": "Over 106,5",
-     "p": 0.5051,
+     "p": 0.5032,
      "teams": [
       2
      ],
@@ -1268,13 +1264,13 @@
     {
      "id": "pts:15:2:u:106.5",
      "label": "Under 106,5",
-     "p": 0.4949,
+     "p": 0.4968,
      "teams": [
       2
      ],
      "groups": [],
-     "odd": 1.87,
-     "prev": 1.82
+     "odd": 1.86,
+     "prev": 1.87
     }
    ],
    "open": true
@@ -1291,46 +1287,46 @@
     {
      "id": "hi:15:1",
      "label": "fredades",
-     "p": 0.2132,
+     "p": 0.2135,
      "teams": [
       1
      ],
      "groups": [
       "hi:15"
      ],
-     "odd": 4.34,
-     "prev": 3.83
+     "odd": 4.33,
+     "prev": 4.34
     },
     {
      "id": "hi:15:6",
      "label": "urimus",
-     "p": 0.0465,
+     "p": 0.0466,
      "teams": [
       6
      ],
      "groups": [
       "hi:15"
      ],
-     "odd": 19.92,
-     "prev": 19.62
+     "odd": 19.86,
+     "prev": 19.92
     },
     {
      "id": "hi:15:9",
      "label": "SUZAO",
-     "p": 0.162,
+     "p": 0.1616,
      "teams": [
       9
      ],
      "groups": [
       "hi:15"
      ],
-     "odd": 5.71,
-     "prev": 5.67
+     "odd": 5.72,
+     "prev": 5.71
     },
     {
      "id": "hi:15:8",
      "label": "akalim",
-     "p": 0.138,
+     "p": 0.1382,
      "teams": [
       8
      ],
@@ -1343,28 +1339,28 @@
     {
      "id": "hi:15:10",
      "label": "RZabo",
-     "p": 0.2431,
+     "p": 0.2441,
      "teams": [
       10
      ],
      "groups": [
       "hi:15"
      ],
-     "odd": 3.8,
-     "prev": 3.9
+     "odd": 3.79,
+     "prev": 3.8
     },
     {
      "id": "hi:15:2",
      "label": "RaphaMansur",
-     "p": 0.1972,
+     "p": 0.196,
      "teams": [
       2
      ],
      "groups": [
       "hi:15"
      ],
-     "odd": 4.69,
-     "prev": 4.93
+     "odd": 4.72,
+     "prev": 4.69
     }
    ],
    "open": true
@@ -1381,46 +1377,46 @@
     {
      "id": "lo:15:1",
      "label": "fredades",
-     "p": 0.0947,
+     "p": 0.0945,
      "teams": [
       1
      ],
      "groups": [
       "lo:15"
      ],
-     "odd": 10.77,
-     "prev": 12.89
+     "odd": 10.79,
+     "prev": 10.77
     },
     {
      "id": "lo:15:6",
      "label": "urimus",
-     "p": 0.3011,
+     "p": 0.3007,
      "teams": [
       6
      ],
      "groups": [
       "lo:15"
      ],
-     "odd": 3.16,
-     "prev": 3.24
+     "odd": 3.17,
+     "prev": 3.16
     },
     {
      "id": "lo:15:9",
      "label": "SUZAO",
-     "p": 0.1709,
+     "p": 0.1714,
      "teams": [
       9
      ],
      "groups": [
       "lo:15"
      ],
-     "odd": 5.71,
-     "prev": 5.84
+     "odd": 5.69,
+     "prev": 5.71
     },
     {
      "id": "lo:15:8",
      "label": "akalim",
-     "p": 0.1957,
+     "p": 0.1956,
      "teams": [
       8
      ],
@@ -1433,28 +1429,28 @@
     {
      "id": "lo:15:10",
      "label": "RZabo",
-     "p": 0.0998,
+     "p": 0.0991,
      "teams": [
       10
      ],
      "groups": [
       "lo:15"
      ],
-     "odd": 6.44,
-     "prev": 6.37
+     "odd": 6.47,
+     "prev": 6.44
     },
     {
      "id": "lo:15:2",
      "label": "RaphaMansur",
-     "p": 0.1377,
+     "p": 0.1386,
      "teams": [
       2
      ],
      "groups": [
       "lo:15"
      ],
-     "odd": 7.18,
-     "prev": 6.87
+     "odd": 7.13,
+     "prev": 7.18
     }
    ],
    "open": true
@@ -1497,54 +1493,54 @@
     {
      "id": "champ:9",
      "label": "SUZAO",
-     "p": 0.1037,
+     "p": 0.1038,
      "teams": [
       9
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 8.93,
-     "prev": 8.74
+     "odd": 8.91,
+     "prev": 8.93
     },
     {
      "id": "champ:8",
      "label": "akalim",
-     "p": 0.065,
+     "p": 0.0649,
      "teams": [
       8
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 14.23,
-     "prev": 14.74
+     "odd": 14.26,
+     "prev": 14.23
     },
     {
      "id": "champ:10",
      "label": "RZabo",
-     "p": 0.2142,
+     "p": 0.2144,
      "teams": [
       10
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 4.32,
-     "prev": 4.22
+     "odd": 4.31,
+     "prev": 4.32
     },
     {
      "id": "champ:2",
      "label": "RaphaMansur",
-     "p": 0.1421,
+     "p": 0.1419,
      "teams": [
       2
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 6.51,
-     "prev": 6.67
+     "odd": 6.52,
+     "prev": 6.51
     }
    ],
    "open": true
@@ -1561,7 +1557,7 @@
     {
      "id": "final:1",
      "label": "fredades",
-     "p": 0.4909,
+     "p": 0.4908,
      "teams": [
       1
      ],
@@ -1587,7 +1583,7 @@
     {
      "id": "final:9",
      "label": "SUZAO",
-     "p": 0.2304,
+     "p": 0.2308,
      "teams": [
       9
      ],
@@ -1600,20 +1596,20 @@
     {
      "id": "final:8",
      "label": "akalim",
-     "p": 0.1537,
+     "p": 0.1534,
      "teams": [
       8
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 6.02,
-     "prev": 6.25
+     "odd": 6.03,
+     "prev": 6.02
     },
     {
      "id": "final:10",
      "label": "RZabo",
-     "p": 0.3555,
+     "p": 0.3558,
      "teams": [
       10
      ],
@@ -1626,7 +1622,7 @@
     {
      "id": "final:2",
      "label": "RaphaMansur",
-     "p": 0.289,
+     "p": 0.2886,
      "teams": [
       2
      ],
@@ -1664,7 +1660,7 @@
     {
      "id": "third:6",
      "label": "urimus",
-     "p": 0.2442,
+     "p": 0.2441,
      "teams": [
       6
      ],
@@ -1677,54 +1673,54 @@
     {
      "id": "third:9",
      "label": "SUZAO",
-     "p": 0.1089,
+     "p": 0.109,
      "teams": [
       9
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 8.5,
-     "prev": 8.34
+     "odd": 8.49,
+     "prev": 8.5
     },
     {
      "id": "third:8",
      "label": "akalim",
-     "p": 0.0985,
+     "p": 0.0983,
      "teams": [
       8
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 9.4,
-     "prev": 9.77
+     "odd": 9.42,
+     "prev": 9.4
     },
     {
      "id": "third:10",
      "label": "RZabo",
-     "p": 0.1556,
+     "p": 0.1559,
      "teams": [
       10
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 5.94,
-     "prev": 5.8
+     "odd": 5.93,
+     "prev": 5.94
     },
     {
      "id": "third:2",
      "label": "RaphaMansur",
-     "p": 0.1248,
+     "p": 0.1246,
      "teams": [
       2
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 7.42,
-     "prev": 7.58
+     "odd": 7.43,
+     "prev": 7.42
     }
    ],
    "open": true
@@ -1741,7 +1737,7 @@
     {
      "id": "exact:1-6",
      "label": "fredades x urimus",
-     "p": 0.2358,
+     "p": 0.2357,
      "teams": [
       1,
       6
@@ -1755,7 +1751,7 @@
     {
      "id": "exact:6-10",
      "label": "urimus x RZabo",
-     "p": 0.1711,
+     "p": 0.1713,
      "teams": [
       6,
       10
@@ -1763,13 +1759,13 @@
      "groups": [
       "lt:playoff"
      ],
-     "odd": 5.41,
-     "prev": 5.29
+     "odd": 5.4,
+     "prev": 5.41
     },
     {
      "id": "exact:1-2",
      "label": "fredades x RaphaMansur",
-     "p": 0.1419,
+     "p": 0.1417,
      "teams": [
       1,
       2
@@ -1777,13 +1773,13 @@
      "groups": [
       "lt:playoff"
      ],
-     "odd": 6.52,
-     "prev": 6.69
+     "odd": 6.53,
+     "prev": 6.52
     },
     {
      "id": "exact:1-9",
      "label": "fredades x SUZAO",
-     "p": 0.1132,
+     "p": 0.1134,
      "teams": [
       1,
       9
@@ -1791,8 +1787,8 @@
      "groups": [
       "lt:playoff"
      ],
-     "odd": 8.17,
-     "prev": 8.04
+     "odd": 8.16,
+     "prev": 8.17
     },
     {
      "id": "exact:2-10",
@@ -1805,13 +1801,13 @@
      "groups": [
       "lt:playoff"
      ],
-     "odd": 9.03,
-     "prev": 9.01
+     "odd": 9.04,
+     "prev": 9.03
     },
     {
      "id": "exact:9-10",
      "label": "SUZAO x RZabo",
-     "p": 0.0819,
+     "p": 0.0821,
      "teams": [
       9,
       10
@@ -1819,13 +1815,13 @@
      "groups": [
       "lt:playoff"
      ],
-     "odd": 11.3,
-     "prev": 10.77
+     "odd": 11.27,
+     "prev": 11.3
     },
     {
      "id": "exact:6-8",
      "label": "urimus x akalim",
-     "p": 0.0737,
+     "p": 0.0736,
      "teams": [
       6,
       8
@@ -1833,13 +1829,13 @@
      "groups": [
       "lt:playoff"
      ],
-     "odd": 12.56,
-     "prev": 13.03
+     "odd": 12.58,
+     "prev": 12.56
     },
     {
      "id": "exact:2-8",
      "label": "akalim x RaphaMansur",
-     "p": 0.0447,
+     "p": 0.0445,
      "teams": [
       2,
       8
@@ -1847,8 +1843,8 @@
      "groups": [
       "lt:playoff"
      ],
-     "odd": 20.73,
-     "prev": 21.95
+     "odd": 20.8,
+     "prev": 20.73
     },
     {
      "id": "exact:8-9",
@@ -1861,8 +1857,8 @@
      "groups": [
       "lt:playoff"
      ],
-     "odd": 26.2,
-     "prev": 26.55
+     "odd": 26.22,
+     "prev": 26.2
     }
    ],
    "open": true
@@ -1879,7 +1875,7 @@
     {
      "id": "sp:any_ge:15:140:y",
      "label": "Sim",
-     "p": 0.2703,
+     "p": 0.27,
      "teams": [
       "*"
      ],
@@ -1890,7 +1886,7 @@
     {
      "id": "sp:any_ge:15:140:n",
      "label": "Não",
-     "p": 0.7297,
+     "p": 0.73,
      "teams": [
       "*"
      ],
@@ -1913,18 +1909,18 @@
     {
      "id": "sp:any_ge:15:150:y",
      "label": "Sim",
-     "p": 0.1042,
+     "p": 0.104,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 8.88,
-     "prev": 8.83
+     "odd": 8.9,
+     "prev": 8.88
     },
     {
      "id": "sp:any_ge:15:150:n",
      "label": "Não",
-     "p": 0.8958,
+     "p": 0.896,
      "teams": [
       "*"
      ],
@@ -1947,24 +1943,24 @@
     {
      "id": "sp:any_lt:15:70:y",
      "label": "Sim",
-     "p": 0.2929,
+     "p": 0.2932,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 3.16,
-     "prev": 3.1
+     "odd": 3.15,
+     "prev": 3.16
     },
     {
      "id": "sp:any_lt:15:70:n",
      "label": "Não",
-     "p": 0.7071,
+     "p": 0.7068,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 1.3,
-     "prev": 1.32
+     "odd": 1.31,
+     "prev": 1.3
     }
    ],
    "open": true
@@ -1981,18 +1977,18 @@
     {
      "id": "sp:any_lt:15:60:y",
      "label": "Sim",
-     "p": 0.111,
+     "p": 0.1113,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 8.34,
-     "prev": 8.06
+     "odd": 8.32,
+     "prev": 8.34
     },
     {
      "id": "sp:any_lt:15:60:n",
      "label": "Não",
-     "p": 0.889,
+     "p": 0.8887,
      "teams": [
       "*"
      ],
@@ -2015,7 +2011,7 @@
     {
      "id": "sp:champ_seed12:y",
      "label": "Sim",
-     "p": 0.475,
+     "p": 0.4749,
      "teams": [
       "*"
      ],
@@ -2026,7 +2022,7 @@
     {
      "id": "sp:champ_seed12:n",
      "label": "Não",
-     "p": 0.525,
+     "p": 0.5251,
      "teams": [
       "*"
      ],
