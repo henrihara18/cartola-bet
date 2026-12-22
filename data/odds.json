@@ -1,1030 +1,1661 @@
 {
- "updated_at": "2026-12-22T00:55:12Z",
+ "updated_at": "2026-12-22T07:13:42Z",
  "season": 2026,
- "week": 15,
+ "week": 16,
  "league": "Cartola 2024",
  "teams": {
   "1": {
    "name": "fredades",
    "seed": 1,
-   "exp": 84.5,
-   "feito": 70.6,
-   "jogaram": 7,
-   "faltam": 1,
-   "exp_escalado": 82.8,
+   "exp": 100.5,
+   "feito": 0,
+   "jogaram": 0,
+   "faltam": 8,
+   "exp_escalado": 89.6,
    "starters": [
     {
      "id": "6804",
      "name": "Jordan Love",
      "pos": "QB",
      "team": "GB",
-     "proj": 22.1,
+     "proj": 18.4,
      "flag": null,
      "status": null,
      "manual": false,
-     "played": true,
-     "real": 27.3
+     "played": false,
+     "real": null
     },
     {
      "id": "4034",
      "name": "Christian McCaffrey",
      "pos": "RB",
      "team": "SF",
-     "proj": 19.2,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 24.7
-    },
-    {
-     "id": "12501",
-     "name": "Matthew Golden",
-     "pos": "WR",
-     "team": "GB",
-     "proj": 16.5,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 6.4
-    },
-    {
-     "id": "8112",
-     "name": "Drake London",
-     "pos": "WR",
-     "team": "ATL",
-     "proj": 0.0,
-     "flag": "Out",
-     "status": "Out",
-     "manual": false,
-     "played": true,
-     "real": 0.0
-    },
-    {
-     "id": "5844",
-     "name": "T.J. Hockenson",
-     "pos": "TE",
-     "team": "MIN",
-     "proj": 9.5,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 12.2
-    },
-    {
-     "id": "2133",
-     "name": "Davante Adams",
-     "pos": "WR",
-     "team": "LAR",
-     "proj": 0.0,
-     "flag": "IR",
-     "status": "IR",
-     "manual": false,
-     "played": true,
-     "real": 0.0
-    },
-    {
-     "id": "13287",
-     "name": "Jeremiyah Love",
-     "pos": "RB",
-     "team": "ARI",
-     "proj": 0.0,
-     "flag": "IR",
-     "status": "IR",
-     "manual": false,
-     "played": true,
-     "real": 0.0
-    },
-    {
-     "id": "7611",
-     "name": "Rhamondre Stevenson",
-     "pos": "RB",
-     "team": "NE",
-     "proj": 12.2,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": false,
-     "real": null
-    }
-   ],
-   "flags": [
-    "Drake London (Out)",
-    "Davante Adams (IR)",
-    "Jeremiyah Love (IR)"
-   ],
-   "entram": [],
-   "saem": [],
-   "manuais": [],
-   "proj": 82.8
-  },
-  "2": {
-   "name": "RaphaMansur",
-   "seed": 6,
-   "exp": 143.2,
-   "feito": 143.24,
-   "jogaram": 8,
-   "faltam": 0,
-   "exp_escalado": 143.2,
-   "starters": [
-    {
-     "id": "11560",
-     "name": "Caleb Williams",
-     "pos": "QB",
-     "team": "CHI",
-     "proj": 17.8,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 32.04
-    },
-    {
-     "id": "5850",
-     "name": "Josh Jacobs",
-     "pos": "RB",
-     "team": "GB",
-     "proj": 16.2,
-     "flag": null,
-     "status": "Questionable",
-     "manual": false,
-     "played": true,
-     "real": 17.0
-    },
-    {
-     "id": "9509",
-     "name": "Bijan Robinson",
-     "pos": "RB",
-     "team": "ATL",
-     "proj": 16.2,
-     "flag": null,
-     "status": "Questionable",
-     "manual": false,
-     "played": true,
-     "real": 10.0
-    },
-    {
-     "id": "4983",
-     "name": "DJ Moore",
-     "pos": "WR",
-     "team": "BUF",
-     "proj": 12.0,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 26.3
-    },
-    {
-     "id": "12519",
-     "name": "Luther Burden III",
-     "pos": "WR",
-     "team": "CHI",
-     "proj": 11.3,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 18.2
-    },
-    {
-     "id": "8131",
-     "name": "Isaiah Likely",
-     "pos": "TE",
-     "team": "NYG",
-     "proj": 10.8,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 3.0
-    },
-    {
-     "id": "13345",
-     "name": "Jonah Coleman",
-     "pos": "RB",
-     "team": "DEN",
-     "proj": 14.9,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 16.2
-    },
-    {
-     "id": "12527",
-     "name": "Ashton Jeanty",
-     "pos": "RB",
-     "team": "LV",
-     "proj": 11.8,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 20.5
-    }
-   ],
-   "flags": [],
-   "entram": [],
-   "saem": [],
-   "manuais": [],
-   "proj": 143.2
-  },
-  "6": {
-   "name": "urimus",
-   "seed": 2,
-   "exp": 90.7,
-   "feito": 90.68,
-   "jogaram": 8,
-   "faltam": 0,
-   "exp_escalado": 90.7,
-   "starters": [
-    {
-     "id": "8183",
-     "name": "Brock Purdy",
-     "pos": "QB",
-     "team": "SF",
-     "proj": 22.1,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 22.58
-    },
-    {
-     "id": "7594",
-     "name": "Chuba Hubbard",
-     "pos": "RB",
-     "team": "CAR",
-     "proj": 18.9,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 24.5
-    },
-    {
-     "id": "5967",
-     "name": "Tony Pollard",
-     "pos": "RB",
-     "team": "TEN",
-     "proj": 17.8,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 16.8
-    },
-    {
-     "id": "13296",
-     "name": "Caleb Douglas",
-     "pos": "WR",
-     "team": "MIA",
-     "proj": 9.0,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 3.1
-    },
-    {
-     "id": "12514",
-     "name": "Emeka Egbuka",
-     "pos": "WR",
-     "team": "TB",
-     "proj": 9.3,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 3.1
-    },
-    {
-     "id": "7553",
-     "name": "Kyle Pitts Sr.",
-     "pos": "TE",
-     "team": "ATL",
-     "proj": 7.1,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 14.7
-    },
-    {
-     "id": "12474",
-     "name": "Woody Marks",
-     "pos": "RB",
-     "team": "HOU",
-     "proj": 8.2,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 3.1
-    },
-    {
-     "id": "11635",
-     "name": "Ladd McConkey",
-     "pos": "WR",
-     "team": "LAC",
-     "proj": 11.8,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 2.8
-    }
-   ],
-   "flags": [],
-   "entram": [],
-   "saem": [],
-   "manuais": [],
-   "proj": 90.7
-  },
-  "8": {
-   "name": "akalim",
-   "seed": 4,
-   "exp": 97.4,
-   "feito": 97.44,
-   "jogaram": 8,
-   "faltam": 0,
-   "exp_escalado": 97.4,
-   "starters": [
-    {
-     "id": "4984",
-     "name": "Josh Allen",
-     "pos": "QB",
-     "team": "BUF",
-     "proj": 22.6,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 32.54
-    },
-    {
-     "id": "6790",
-     "name": "D'Andre Swift",
-     "pos": "RB",
-     "team": "CHI",
-     "proj": 12.4,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 14.5
-    },
-    {
-     "id": "6813",
-     "name": "Jonathan Taylor",
-     "pos": "RB",
-     "team": "IND",
-     "proj": 17.4,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 7.1
-    },
-    {
-     "id": "13346",
-     "name": "Denzel Boston",
-     "pos": "WR",
-     "team": "CLE",
-     "proj": 8.5,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 2.1
-    },
-    {
-     "id": "13279",
-     "name": "Carnell Tate",
-     "pos": "WR",
-     "team": "TEN",
-     "proj": 0.0,
-     "flag": "Out",
-     "status": "Out",
-     "manual": false,
-     "played": true,
-     "real": 3.6
-    },
-    {
-     "id": "12506",
-     "name": "Harold Fannin Jr.",
-     "pos": "TE",
-     "team": "CLE",
-     "proj": 8.7,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 14.9
-    },
-    {
-     "id": "9506",
-     "name": "Sean Tucker",
-     "pos": "RB",
-     "team": "TB",
-     "proj": 13.0,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 21.3
-    },
-    {
-     "id": "12533",
-     "name": "Jacory Croskey-Merritt",
-     "pos": "RB",
-     "team": "WAS",
-     "proj": 12.4,
-     "flag": null,
-     "status": "Questionable",
-     "manual": false,
-     "played": true,
-     "real": 1.4
-    }
-   ],
-   "flags": [
-    "Carnell Tate (Out)"
-   ],
-   "entram": [],
-   "saem": [],
-   "manuais": [],
-   "proj": 97.4
-  },
-  "9": {
-   "name": "SUZAO",
-   "seed": 3,
-   "exp": 117.0,
-   "feito": 101.1,
-   "jogaram": 7,
-   "faltam": 1,
-   "exp_escalado": 117.7,
-   "starters": [
-    {
-     "id": "8150",
-     "name": "Kyren Williams",
-     "pos": "RB",
-     "team": "LAR",
-     "proj": 12.0,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 12.4
-    },
-    {
-     "id": "9221",
-     "name": "Jahmyr Gibbs",
-     "pos": "RB",
-     "team": "DET",
-     "proj": 19.8,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 28.7
-    },
-    {
-     "id": "11620",
-     "name": "Rome Odunze",
-     "pos": "WR",
-     "team": "CHI",
-     "proj": 11.6,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 12.7
-    },
-    {
-     "id": "11632",
-     "name": "Malik Nabers",
-     "pos": "WR",
-     "team": "NYG",
-     "proj": 11.3,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 18.4
-    },
-    {
-     "id": "7600",
-     "name": "Pat Freiermuth",
-     "pos": "TE",
-     "team": "PIT",
-     "proj": 7.8,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 6.9
-    },
-    {
-     "id": "8167",
-     "name": "Christian Watson",
-     "pos": "WR",
-     "team": "GB",
-     "proj": 16.1,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 14.6
-    },
-    {
-     "id": "9997",
-     "name": "Zay Flowers",
-     "pos": "WR",
-     "team": "BAL",
-     "proj": 13.6,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 7.4
-    },
-    {
-     "id": "4046",
-     "name": "Patrick Mahomes",
-     "pos": "QB",
-     "team": "KC",
      "proj": 16.6,
      "flag": null,
      "status": null,
      "manual": false,
      "played": false,
      "real": null
+    },
+    {
+     "id": "7611",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "team": "NE",
+     "proj": 13.9,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "12501",
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "team": "GB",
+     "proj": 15.1,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "10213",
+     "name": "Tre Tucker",
+     "pos": "WR",
+     "team": "LV",
+     "proj": 9.0,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "5844",
+     "name": "T.J. Hockenson",
+     "pos": "TE",
+     "team": "MIN",
+     "proj": 9.2,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "4147",
+     "name": "Samaje Perine",
+     "pos": "RB",
+     "team": "CIN",
+     "proj": 8.9,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "9480",
+     "name": "Brenton Strange",
+     "pos": "TE",
+     "team": "JAX",
+     "proj": 8.7,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    }
+   ],
+   "flags": [
+    "Jeremiyah Love (IR)"
+   ],
+   "entram": [
+    "Tre Tucker",
+    "Brenton Strange"
+   ],
+   "saem": [
+    "Quentin Johnston",
+    "Jeremiyah Love"
+   ],
+   "manuais": [],
+   "proj": 99.8
+  },
+  "2": {
+   "name": "RaphaMansur",
+   "seed": 6,
+   "exp": 107.9,
+   "feito": 0,
+   "jogaram": 0,
+   "faltam": 8,
+   "exp_escalado": 110.5,
+   "starters": [
+    {
+     "id": "3294",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "team": "DAL",
+     "proj": 18.0,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "9509",
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "team": "ATL",
+     "proj": 15.7,
+     "flag": null,
+     "status": "Questionable",
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "12527",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "team": "LV",
+     "proj": 15.5,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "12492",
+     "name": "Pat Bryant",
+     "pos": "WR",
+     "team": "DEN",
+     "proj": 11.6,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "12519",
+     "name": "Luther Burden III",
+     "pos": "WR",
+     "team": "CHI",
+     "proj": 11.5,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "8131",
+     "name": "Isaiah Likely",
+     "pos": "TE",
+     "team": "NYG",
+     "proj": 12.0,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "5850",
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "team": "GB",
+     "proj": 14.0,
+     "flag": null,
+     "status": "Questionable",
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "13345",
+     "name": "Jonah Coleman",
+     "pos": "RB",
+     "team": "DEN",
+     "proj": 12.8,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
     }
    ],
    "flags": [],
-   "entram": [],
-   "saem": [],
+   "entram": [
+    "Dak Prescott",
+    "Pat Bryant"
+   ],
+   "saem": [
+    "Caleb Williams",
+    "DJ Moore"
+   ],
    "manuais": [],
-   "proj": 117.7
+   "proj": 111.1
+  },
+  "6": {
+   "name": "urimus",
+   "seed": 2,
+   "exp": 98.5,
+   "feito": 0,
+   "jogaram": 0,
+   "faltam": 8,
+   "exp_escalado": 96.3,
+   "starters": [
+    {
+     "id": "8183",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "team": "SF",
+     "proj": 19.0,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "7594",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "team": "CAR",
+     "proj": 16.5,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "5967",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "team": "TEN",
+     "proj": 15.2,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "11635",
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "team": "LAC",
+     "proj": 12.2,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "13296",
+     "name": "Caleb Douglas",
+     "pos": "WR",
+     "team": "MIA",
+     "proj": 9.9,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "10859",
+     "name": "Sam LaPorta",
+     "pos": "TE",
+     "team": "DET",
+     "proj": 8.7,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "12474",
+     "name": "Woody Marks",
+     "pos": "RB",
+     "team": "HOU",
+     "proj": 8.7,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "12514",
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "team": "TB",
+     "proj": 7.7,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    }
+   ],
+   "flags": [],
+   "entram": [
+    "Sam LaPorta"
+   ],
+   "saem": [
+    "Kyle Pitts Sr."
+   ],
+   "manuais": [],
+   "proj": 97.9
+  },
+  "8": {
+   "name": "akalim",
+   "seed": 4,
+   "exp": 93.5,
+   "feito": 0,
+   "jogaram": 0,
+   "faltam": 8,
+   "exp_escalado": 83.1,
+   "starters": [
+    {
+     "id": "4984",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "team": "BUF",
+     "proj": 21.9,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "6813",
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "team": "IND",
+     "proj": 15.4,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "6790",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "team": "CHI",
+     "proj": 12.3,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "13670",
+     "name": "Harrison Wallace III",
+     "pos": "WR",
+     "team": "ARI",
+     "proj": 9.6,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "13346",
+     "name": "Denzel Boston",
+     "pos": "WR",
+     "team": "CLE",
+     "proj": 9.4,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "12506",
+     "name": "Harold Fannin Jr.",
+     "pos": "TE",
+     "team": "CLE",
+     "proj": 9.2,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "12533",
+     "name": "Jacory Croskey-Merritt",
+     "pos": "RB",
+     "team": "WAS",
+     "proj": 7.9,
+     "flag": null,
+     "status": "Questionable",
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "13285",
+     "name": "Malachi Fields",
+     "pos": "WR",
+     "team": "NYG",
+     "proj": 7.1,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    }
+   ],
+   "flags": [
+    "Carnell Tate (Out)"
+   ],
+   "entram": [
+    "Harrison Wallace III",
+    "Malachi Fields"
+   ],
+   "saem": [
+    "Carnell Tate",
+    "Sean Tucker"
+   ],
+   "manuais": [],
+   "proj": 92.8
+  },
+  "9": {
+   "name": "SUZAO",
+   "seed": 3,
+   "exp": 104.3,
+   "feito": 0,
+   "jogaram": 0,
+   "faltam": 8,
+   "exp_escalado": 107.7,
+   "starters": [
+    {
+     "id": "13269",
+     "name": "Fernando Mendoza",
+     "pos": "QB",
+     "team": "LV",
+     "proj": 18.6,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "9221",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "team": "DET",
+     "proj": 24.6,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "8150",
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "team": "LAR",
+     "proj": 7.8,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "8167",
+     "name": "Christian Watson",
+     "pos": "WR",
+     "team": "GB",
+     "proj": 14.9,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "11632",
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "team": "NYG",
+     "proj": 13.1,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "7600",
+     "name": "Pat Freiermuth",
+     "pos": "TE",
+     "team": "PIT",
+     "proj": 5.4,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "9997",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "team": "BAL",
+     "proj": 13.1,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "11620",
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "team": "CHI",
+     "proj": 11.4,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    }
+   ],
+   "flags": [],
+   "entram": [
+    "Fernando Mendoza"
+   ],
+   "saem": [
+    "Patrick Mahomes"
+   ],
+   "manuais": [],
+   "proj": 108.9
   },
   "10": {
    "name": "RZabo",
    "seed": 5,
-   "exp": 107.5,
-   "feito": 107.48,
-   "jogaram": 8,
-   "faltam": 0,
-   "exp_escalado": 107.5,
+   "exp": 112.6,
+   "feito": 0,
+   "jogaram": 0,
+   "faltam": 8,
+   "exp_escalado": 115.6,
    "starters": [
     {
      "id": "6770",
      "name": "Joe Burrow",
      "pos": "QB",
      "team": "CIN",
-     "proj": 22.8,
+     "proj": 23.3,
      "flag": null,
      "status": null,
      "manual": false,
-     "played": true,
-     "real": 16.18
+     "played": false,
+     "real": null
     },
     {
      "id": "7588",
      "name": "Javonte Williams",
      "pos": "RB",
      "team": "DAL",
-     "proj": 13.5,
+     "proj": 13.9,
      "flag": null,
      "status": null,
      "manual": false,
-     "played": true,
-     "real": 8.8
+     "played": false,
+     "real": null
     },
     {
      "id": "11586",
      "name": "Blake Corum",
      "pos": "RB",
      "team": "LAR",
-     "proj": 19.0,
+     "proj": 12.9,
      "flag": null,
      "status": null,
      "manual": false,
-     "played": true,
-     "real": 22.4
+     "played": false,
+     "real": null
     },
     {
      "id": "9488",
      "name": "Jaxon Smith-Njigba",
      "pos": "WR",
      "team": "SEA",
-     "proj": 20.8,
+     "proj": 19.6,
      "flag": null,
      "status": null,
      "manual": false,
-     "played": true,
-     "real": 15.0
-    },
-    {
-     "id": "1479",
-     "name": "Keenan Allen",
-     "pos": "WR",
-     "team": "SF",
-     "proj": 6.9,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 2.3
-    },
-    {
-     "id": "11604",
-     "name": "Brock Bowers",
-     "pos": "TE",
-     "team": "LV",
-     "proj": 14.0,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": true,
-     "real": 15.5
+     "played": false,
+     "real": null
     },
     {
      "id": "6801",
      "name": "Tee Higgins",
      "pos": "WR",
      "team": "CIN",
-     "proj": 14.9,
+     "proj": 14.5,
      "flag": null,
      "status": null,
      "manual": false,
-     "played": true,
-     "real": 18.6
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "11604",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "team": "LV",
+     "proj": 15.8,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
+    },
+    {
+     "id": "11576",
+     "name": "Braelon Allen",
+     "pos": "RB",
+     "team": "NYJ",
+     "proj": 8.8,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
     },
     {
      "id": "12489",
      "name": "RJ Harvey",
      "pos": "RB",
      "team": "DEN",
-     "proj": 9.0,
+     "proj": 8.1,
      "flag": null,
      "status": null,
      "manual": false,
-     "played": true,
-     "real": 8.7
+     "played": false,
+     "real": null
     }
    ],
    "flags": [],
-   "entram": [],
-   "saem": [],
+   "entram": [
+    "Braelon Allen"
+   ],
+   "saem": [
+    "Keenan Allen"
+   ],
    "manuais": [],
-   "proj": 107.5
+   "proj": 116.9
   }
  },
  "markets": [
   {
-   "id": "ml:15:2:9",
+   "id": "ml:16:1:10",
    "kind": "ml",
-   "section": "Semana 15: jogos",
+   "section": "Semana 16: jogos",
    "title": "Vencedor",
-   "group": "RaphaMansur x SUZAO",
-   "note": "playoff, 1ª rodada (quartas)",
-   "closes_at": "2026-12-22T01:15:00Z",
+   "group": "fredades x RZabo",
+   "note": "playoff, semifinal",
+   "closes_at": "2026-12-25T01:15:00Z",
    "sels": [
     {
-     "id": "ml:15:2:9:2",
-     "label": "RaphaMansur",
-     "p": 0.9989,
+     "id": "ml:16:1:10:1",
+     "label": "fredades",
+     "p": 0.3479,
      "teams": [
-      2,
-      9
+      1,
+      10
      ],
      "groups": [
-      "g:15:2:9"
+      "g:16:1:10"
      ],
-     "odd": 1.01,
+     "odd": 2.66,
      "prev": null
     },
     {
-     "id": "ml:15:2:9:9",
-     "label": "SUZAO",
-     "p": 0.0011,
+     "id": "ml:16:1:10:10",
+     "label": "RZabo",
+     "p": 0.6521,
      "teams": [
-      2,
-      9
+      1,
+      10
      ],
      "groups": [
-      "g:15:2:9"
+      "g:16:1:10"
      ],
-     "odd": 11.11,
+     "odd": 1.41,
      "prev": null
     }
    ],
    "open": true
   },
   {
-   "id": "hc:15:2:9",
+   "id": "hc:16:1:10",
    "kind": "hc",
-   "section": "Semana 15: jogos",
+   "section": "Semana 16: jogos",
    "title": "Handicap",
-   "group": "RaphaMansur x SUZAO",
-   "note": "playoff, 1ª rodada (quartas)",
-   "closes_at": "2026-12-22T01:15:00Z",
+   "group": "fredades x RZabo",
+   "note": "playoff, semifinal",
+   "closes_at": "2026-12-25T01:15:00Z",
    "sels": [
     {
-     "id": "hc:15:2:9:2:-26.5",
-     "label": "RaphaMansur −26,5",
-     "p": 0.4888,
+     "id": "hc:16:1:10:10:-12.5",
+     "label": "RZabo −12,5",
+     "p": 0.4937,
      "teams": [
-      2,
-      9
+      1,
+      10
      ],
      "groups": [
-      "g:15:2:9"
+      "g:16:1:10"
      ],
-     "odd": 1.89,
+     "odd": 1.87,
      "prev": null
     },
     {
-     "id": "hc:15:2:9:9:+26.5",
-     "label": "SUZAO +26,5",
-     "p": 0.5112,
+     "id": "hc:16:1:10:1:+12.5",
+     "label": "fredades +12,5",
+     "p": 0.5063,
      "teams": [
-      2,
-      9
+      1,
+      10
      ],
      "groups": [
-      "g:15:2:9"
+      "g:16:1:10"
      ],
-     "odd": 1.81,
+     "odd": 1.82,
      "prev": null
     }
    ],
    "open": true
   },
   {
-   "id": "tot:15:2:9",
+   "id": "tot:16:1:10",
    "kind": "tot",
-   "section": "Semana 15: jogos",
+   "section": "Semana 16: jogos",
    "title": "Total de pontos",
-   "group": "RaphaMansur x SUZAO",
-   "note": "playoff, 1ª rodada (quartas)",
-   "closes_at": "2026-12-22T01:15:00Z",
+   "group": "fredades x RZabo",
+   "note": "playoff, semifinal",
+   "closes_at": "2026-12-25T01:15:00Z",
    "sels": [
     {
-     "id": "tot:15:2:9:o:260.5",
-     "label": "Over 260,5",
-     "p": 0.4872,
+     "id": "tot:16:1:10:o:213.5",
+     "label": "Over 213,5",
+     "p": 0.4965,
      "teams": [
-      2,
-      9
+      1,
+      10
      ],
      "groups": [
-      "g:15:2:9"
-     ],
-     "odd": 1.83,
-     "prev": 1.77
-    },
-    {
-     "id": "tot:15:2:9:u:260.5",
-     "label": "Under 260,5",
-     "p": 0.5128,
-     "teams": [
-      2,
-      9
-     ],
-     "groups": [
-      "g:15:2:9"
+      "g:16:1:10"
      ],
      "odd": 1.86,
-     "prev": 1.93
-    }
-   ],
-   "open": true
-  },
-  {
-   "id": "mg:15:2:9",
-   "kind": "mg",
-   "section": "Semana 15: jogos",
-   "title": "Margem de vitória (pontos)",
-   "group": "RaphaMansur x SUZAO",
-   "note": "playoff, 1ª rodada (quartas)",
-   "closes_at": "2026-12-22T01:15:00Z",
-   "sels": [
-    {
-     "id": "mg:15:2:9:0-10",
-     "label": "Até 10",
-     "p": 0.0293,
-     "teams": [
-      2,
-      9
-     ],
-     "groups": [
-      "g:15:2:9"
-     ],
-     "odd": 31.55,
-     "prev": 27.7
+     "prev": null
     },
     {
-     "id": "mg:15:2:9:10-25",
-     "label": "De 10 a 25",
-     "p": 0.4123,
-     "teams": [
-      2,
-      9
-     ],
-     "groups": [
-      "g:15:2:9"
-     ],
-     "odd": 2.24,
-     "prev": 2.17
-    },
-    {
-     "id": "mg:15:2:9:25-40",
-     "label": "De 25 a 40",
+     "id": "tot:16:1:10:u:213.5",
+     "label": "Under 213,5",
      "p": 0.5035,
      "teams": [
-      2,
-      9
+      1,
+      10
      ],
      "groups": [
-      "g:15:2:9"
+      "g:16:1:10"
      ],
      "odd": 1.83,
-     "prev": 1.89
+     "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "mg:16:1:10",
+   "kind": "mg",
+   "section": "Semana 16: jogos",
+   "title": "Margem de vitória (pontos)",
+   "group": "fredades x RZabo",
+   "note": "playoff, semifinal",
+   "closes_at": "2026-12-25T01:15:00Z",
+   "sels": [
+    {
+     "id": "mg:16:1:10:0-10",
+     "label": "Até 10",
+     "p": 0.2358,
+     "teams": [
+      1,
+      10
+     ],
+     "groups": [
+      "g:16:1:10"
+     ],
+     "odd": 3.92,
+     "prev": null
     },
     {
-     "id": "mg:15:2:9:40-",
+     "id": "mg:16:1:10:10-25",
+     "label": "De 10 a 25",
+     "p": 0.3097,
+     "teams": [
+      1,
+      10
+     ],
+     "groups": [
+      "g:16:1:10"
+     ],
+     "odd": 2.98,
+     "prev": null
+    },
+    {
+     "id": "mg:16:1:10:25-40",
+     "label": "De 25 a 40",
+     "p": 0.2241,
+     "teams": [
+      1,
+      10
+     ],
+     "groups": [
+      "g:16:1:10"
+     ],
+     "odd": 4.13,
+     "prev": null
+    },
+    {
+     "id": "mg:16:1:10:40-",
      "label": "Mais de 40",
-     "p": 0.0548,
+     "p": 0.2304,
      "teams": [
-      2,
-      9
+      1,
+      10
      ],
      "groups": [
-      "g:15:2:9"
+      "g:16:1:10"
      ],
-     "odd": 16.88,
-     "prev": 17.77
-    }
-   ],
-   "open": true
-  },
-  {
-   "id": "pts:15:1",
-   "kind": "pts",
-   "section": "Semana 15: pontos por time",
-   "title": "fredades",
-   "group": null,
-   "note": null,
-   "closes_at": "2026-12-22T01:15:00Z",
-   "sels": [
-    {
-     "id": "pts:15:1:o:84.5",
-     "label": "Over 84,5",
-     "p": 0.5029,
-     "teams": [
-      1
-     ],
-     "groups": [],
-     "odd": 1.9,
-     "prev": 1.98
-    },
-    {
-     "id": "pts:15:1:u:84.5",
-     "label": "Under 84,5",
-     "p": 0.4971,
-     "teams": [
-      1
-     ],
-     "groups": [],
-     "odd": 1.8,
-     "prev": 1.73
-    }
-   ],
-   "open": true
-  },
-  {
-   "id": "pts:15:9",
-   "kind": "pts",
-   "section": "Semana 15: pontos por time",
-   "title": "SUZAO",
-   "group": null,
-   "note": null,
-   "closes_at": "2026-12-22T01:15:00Z",
-   "sels": [
-    {
-     "id": "pts:15:9:o:116.5",
-     "label": "Over 116,5",
-     "p": 0.5218,
-     "teams": [
-      9
-     ],
-     "groups": [],
-     "odd": 1.77,
-     "prev": null
-    },
-    {
-     "id": "pts:15:9:u:116.5",
-     "label": "Under 116,5",
-     "p": 0.4782,
-     "teams": [
-      9
-     ],
-     "groups": [],
-     "odd": 1.93,
+     "odd": 4.01,
      "prev": null
     }
    ],
    "open": true
   },
   {
-   "id": "hi:15",
-   "kind": "hi",
-   "section": "Semana 15: maior e menor placar",
-   "title": "Maior placar da rodada (entre os 6 times dos playoffs)",
-   "group": null,
-   "note": null,
-   "closes_at": "2026-12-22T01:15:00Z",
+   "id": "ml:16:6:2",
+   "kind": "ml",
+   "section": "Semana 16: jogos",
+   "title": "Vencedor",
+   "group": "urimus x RaphaMansur",
+   "note": "playoff, semifinal",
+   "closes_at": "2026-12-25T01:15:00Z",
    "sels": [
     {
-     "id": "hi:15:9",
-     "label": "SUZAO",
-     "p": 0.0011,
+     "id": "ml:16:6:2:6",
+     "label": "urimus",
+     "p": 0.3821,
      "teams": [
-      9
-     ],
-     "groups": [
-      "hi:15"
-     ],
-     "odd": 50.0,
-     "prev": null
-    },
-    {
-     "id": "hi:15:2",
-     "label": "RaphaMansur",
-     "p": 0.9989,
-     "teams": [
+      6,
       2
      ],
      "groups": [
-      "hi:15"
+      "g:16:6:2"
      ],
-     "odd": 1.01,
+     "odd": 2.42,
+     "prev": null
+    },
+    {
+     "id": "ml:16:6:2:2",
+     "label": "RaphaMansur",
+     "p": 0.6179,
+     "teams": [
+      6,
+      2
+     ],
+     "groups": [
+      "g:16:6:2"
+     ],
+     "odd": 1.49,
      "prev": null
     }
    ],
    "open": true
   },
   {
-   "id": "lo:15",
-   "kind": "lo",
-   "section": "Semana 15: maior e menor placar",
-   "title": "Menor placar da rodada (entre os 6 times dos playoffs)",
-   "group": null,
-   "note": null,
-   "closes_at": "2026-12-22T01:15:00Z",
+   "id": "hc:16:6:2",
+   "kind": "hc",
+   "section": "Semana 16: jogos",
+   "title": "Handicap",
+   "group": "urimus x RaphaMansur",
+   "note": "playoff, semifinal",
+   "closes_at": "2026-12-25T01:15:00Z",
    "sels": [
     {
-     "id": "lo:15:1",
+     "id": "hc:16:6:2:2:-9.5",
+     "label": "RaphaMansur −9,5",
+     "p": 0.4988,
+     "teams": [
+      6,
+      2
+     ],
+     "groups": [
+      "g:16:6:2"
+     ],
+     "odd": 1.85,
+     "prev": null
+    },
+    {
+     "id": "hc:16:6:2:6:+9.5",
+     "label": "urimus +9,5",
+     "p": 0.5012,
+     "teams": [
+      6,
+      2
+     ],
+     "groups": [
+      "g:16:6:2"
+     ],
+     "odd": 1.84,
+     "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "tot:16:6:2",
+   "kind": "tot",
+   "section": "Semana 16: jogos",
+   "title": "Total de pontos",
+   "group": "urimus x RaphaMansur",
+   "note": "playoff, semifinal",
+   "closes_at": "2026-12-25T01:15:00Z",
+   "sels": [
+    {
+     "id": "tot:16:6:2:o:206.5",
+     "label": "Over 206,5",
+     "p": 0.498,
+     "teams": [
+      6,
+      2
+     ],
+     "groups": [
+      "g:16:6:2"
+     ],
+     "odd": 1.85,
+     "prev": null
+    },
+    {
+     "id": "tot:16:6:2:u:206.5",
+     "label": "Under 206,5",
+     "p": 0.502,
+     "teams": [
+      6,
+      2
+     ],
+     "groups": [
+      "g:16:6:2"
+     ],
+     "odd": 1.84,
+     "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "mg:16:6:2",
+   "kind": "mg",
+   "section": "Semana 16: jogos",
+   "title": "Margem de vitória (pontos)",
+   "group": "urimus x RaphaMansur",
+   "note": "playoff, semifinal",
+   "closes_at": "2026-12-25T01:15:00Z",
+   "sels": [
+    {
+     "id": "mg:16:6:2:0-10",
+     "label": "Até 10",
+     "p": 0.2407,
+     "teams": [
+      6,
+      2
+     ],
+     "groups": [
+      "g:16:6:2"
+     ],
+     "odd": 3.84,
+     "prev": null
+    },
+    {
+     "id": "mg:16:6:2:10-25",
+     "label": "De 10 a 25",
+     "p": 0.3156,
+     "teams": [
+      6,
+      2
+     ],
+     "groups": [
+      "g:16:6:2"
+     ],
+     "odd": 2.93,
+     "prev": null
+    },
+    {
+     "id": "mg:16:6:2:25-40",
+     "label": "De 25 a 40",
+     "p": 0.2248,
+     "teams": [
+      6,
+      2
+     ],
+     "groups": [
+      "g:16:6:2"
+     ],
+     "odd": 4.11,
+     "prev": null
+    },
+    {
+     "id": "mg:16:6:2:40-",
+     "label": "Mais de 40",
+     "p": 0.2189,
+     "teams": [
+      6,
+      2
+     ],
+     "groups": [
+      "g:16:6:2"
+     ],
+     "odd": 4.22,
+     "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "ml:16:8:9",
+   "kind": "ml",
+   "section": "Semana 16: jogos",
+   "title": "Vencedor",
+   "group": "akalim x SUZAO",
+   "note": "playoff, disputa de 5º lugar",
+   "closes_at": "2026-12-25T01:15:00Z",
+   "sels": [
+    {
+     "id": "ml:16:8:9:8",
+     "label": "akalim",
+     "p": 0.3648,
+     "teams": [
+      8,
+      9
+     ],
+     "groups": [
+      "g:16:8:9"
+     ],
+     "odd": 2.53,
+     "prev": null
+    },
+    {
+     "id": "ml:16:8:9:9",
+     "label": "SUZAO",
+     "p": 0.6352,
+     "teams": [
+      8,
+      9
+     ],
+     "groups": [
+      "g:16:8:9"
+     ],
+     "odd": 1.45,
+     "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "hc:16:8:9",
+   "kind": "hc",
+   "section": "Semana 16: jogos",
+   "title": "Handicap",
+   "group": "akalim x SUZAO",
+   "note": "playoff, disputa de 5º lugar",
+   "closes_at": "2026-12-25T01:15:00Z",
+   "sels": [
+    {
+     "id": "hc:16:8:9:9:-10.5",
+     "label": "SUZAO −10,5",
+     "p": 0.5037,
+     "teams": [
+      8,
+      9
+     ],
+     "groups": [
+      "g:16:8:9"
+     ],
+     "odd": 1.83,
+     "prev": null
+    },
+    {
+     "id": "hc:16:8:9:8:+10.5",
+     "label": "akalim +10,5",
+     "p": 0.4963,
+     "teams": [
+      8,
+      9
+     ],
+     "groups": [
+      "g:16:8:9"
+     ],
+     "odd": 1.86,
+     "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "tot:16:8:9",
+   "kind": "tot",
+   "section": "Semana 16: jogos",
+   "title": "Total de pontos",
+   "group": "akalim x SUZAO",
+   "note": "playoff, disputa de 5º lugar",
+   "closes_at": "2026-12-25T01:15:00Z",
+   "sels": [
+    {
+     "id": "tot:16:8:9:o:197.5",
+     "label": "Over 197,5",
+     "p": 0.5039,
+     "teams": [
+      8,
+      9
+     ],
+     "groups": [
+      "g:16:8:9"
+     ],
+     "odd": 1.83,
+     "prev": null
+    },
+    {
+     "id": "tot:16:8:9:u:197.5",
+     "label": "Under 197,5",
+     "p": 0.4961,
+     "teams": [
+      8,
+      9
+     ],
+     "groups": [
+      "g:16:8:9"
+     ],
+     "odd": 1.86,
+     "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "mg:16:8:9",
+   "kind": "mg",
+   "section": "Semana 16: jogos",
+   "title": "Margem de vitória (pontos)",
+   "group": "akalim x SUZAO",
+   "note": "playoff, disputa de 5º lugar",
+   "closes_at": "2026-12-25T01:15:00Z",
+   "sels": [
+    {
+     "id": "mg:16:8:9:0-10",
+     "label": "Até 10",
+     "p": 0.238,
+     "teams": [
+      8,
+      9
+     ],
+     "groups": [
+      "g:16:8:9"
+     ],
+     "odd": 3.89,
+     "prev": null
+    },
+    {
+     "id": "mg:16:8:9:10-25",
+     "label": "De 10 a 25",
+     "p": 0.3118,
+     "teams": [
+      8,
+      9
+     ],
+     "groups": [
+      "g:16:8:9"
+     ],
+     "odd": 2.96,
+     "prev": null
+    },
+    {
+     "id": "mg:16:8:9:25-40",
+     "label": "De 25 a 40",
+     "p": 0.2246,
+     "teams": [
+      8,
+      9
+     ],
+     "groups": [
+      "g:16:8:9"
+     ],
+     "odd": 4.12,
+     "prev": null
+    },
+    {
+     "id": "mg:16:8:9:40-",
+     "label": "Mais de 40",
+     "p": 0.2256,
+     "teams": [
+      8,
+      9
+     ],
+     "groups": [
+      "g:16:8:9"
+     ],
+     "odd": 4.1,
+     "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "pts:16:1",
+   "kind": "pts",
+   "section": "Semana 16: pontos por time",
+   "title": "fredades",
+   "group": null,
+   "note": null,
+   "closes_at": "2026-12-25T01:15:00Z",
+   "sels": [
+    {
+     "id": "pts:16:1:o:100.5",
+     "label": "Over 100,5",
+     "p": 0.5015,
+     "teams": [
+      1
+     ],
+     "groups": [],
+     "odd": 1.84,
+     "prev": null
+    },
+    {
+     "id": "pts:16:1:u:100.5",
+     "label": "Under 100,5",
+     "p": 0.4985,
+     "teams": [
+      1
+     ],
+     "groups": [],
+     "odd": 1.85,
+     "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "pts:16:6",
+   "kind": "pts",
+   "section": "Semana 16: pontos por time",
+   "title": "urimus",
+   "group": null,
+   "note": null,
+   "closes_at": "2026-12-25T01:15:00Z",
+   "sels": [
+    {
+     "id": "pts:16:6:o:98.5",
+     "label": "Over 98,5",
+     "p": 0.5002,
+     "teams": [
+      6
+     ],
+     "groups": [],
+     "odd": 1.85,
+     "prev": null
+    },
+    {
+     "id": "pts:16:6:u:98.5",
+     "label": "Under 98,5",
+     "p": 0.4998,
+     "teams": [
+      6
+     ],
+     "groups": [],
+     "odd": 1.85,
+     "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "pts:16:9",
+   "kind": "pts",
+   "section": "Semana 16: pontos por time",
+   "title": "SUZAO",
+   "group": null,
+   "note": null,
+   "closes_at": "2026-12-25T01:15:00Z",
+   "sels": [
+    {
+     "id": "pts:16:9:o:104.5",
+     "label": "Over 104,5",
+     "p": 0.4972,
+     "teams": [
+      9
+     ],
+     "groups": [],
+     "odd": 1.86,
+     "prev": null
+    },
+    {
+     "id": "pts:16:9:u:104.5",
+     "label": "Under 104,5",
+     "p": 0.5028,
+     "teams": [
+      9
+     ],
+     "groups": [],
+     "odd": 1.84,
+     "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "pts:16:8",
+   "kind": "pts",
+   "section": "Semana 16: pontos por time",
+   "title": "akalim",
+   "group": null,
+   "note": null,
+   "closes_at": "2026-12-25T01:15:00Z",
+   "sels": [
+    {
+     "id": "pts:16:8:o:93.5",
+     "label": "Over 93,5",
+     "p": 0.4998,
+     "teams": [
+      8
+     ],
+     "groups": [],
+     "odd": 1.85,
+     "prev": null
+    },
+    {
+     "id": "pts:16:8:u:93.5",
+     "label": "Under 93,5",
+     "p": 0.5002,
+     "teams": [
+      8
+     ],
+     "groups": [],
+     "odd": 1.85,
+     "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "pts:16:10",
+   "kind": "pts",
+   "section": "Semana 16: pontos por time",
+   "title": "RZabo",
+   "group": null,
+   "note": null,
+   "closes_at": "2026-12-25T01:15:00Z",
+   "sels": [
+    {
+     "id": "pts:16:10:o:112.5",
+     "label": "Over 112,5",
+     "p": 0.5022,
+     "teams": [
+      10
+     ],
+     "groups": [],
+     "odd": 1.84,
+     "prev": null
+    },
+    {
+     "id": "pts:16:10:u:112.5",
+     "label": "Under 112,5",
+     "p": 0.4978,
+     "teams": [
+      10
+     ],
+     "groups": [],
+     "odd": 1.86,
+     "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "pts:16:2",
+   "kind": "pts",
+   "section": "Semana 16: pontos por time",
+   "title": "RaphaMansur",
+   "group": null,
+   "note": null,
+   "closes_at": "2026-12-25T01:15:00Z",
+   "sels": [
+    {
+     "id": "pts:16:2:o:107.5",
+     "label": "Over 107,5",
+     "p": 0.5072,
+     "teams": [
+      2
+     ],
+     "groups": [],
+     "odd": 1.82,
+     "prev": null
+    },
+    {
+     "id": "pts:16:2:u:107.5",
+     "label": "Under 107,5",
+     "p": 0.4928,
+     "teams": [
+      2
+     ],
+     "groups": [],
+     "odd": 1.87,
+     "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "hi:16",
+   "kind": "hi",
+   "section": "Semana 16: maior e menor placar",
+   "title": "Maior placar da rodada (entre os 6 times dos playoffs)",
+   "group": null,
+   "note": null,
+   "closes_at": "2026-12-25T01:15:00Z",
+   "sels": [
+    {
+     "id": "hi:16:1",
      "label": "fredades",
-     "p": 0.7617,
+     "p": 0.131,
      "teams": [
       1
      ],
      "groups": [
-      "lo:15"
+      "hi:16"
      ],
-     "odd": 1.21,
-     "prev": 1.18
+     "odd": 7.06,
+     "prev": null
     },
     {
-     "id": "lo:15:6",
+     "id": "hi:16:6",
      "label": "urimus",
-     "p": 0.2379,
+     "p": 0.1127,
      "teams": [
       6
      ],
      "groups": [
-      "lo:15"
+      "hi:16"
      ],
-     "odd": 3.89,
-     "prev": 4.21
+     "odd": 8.21,
+     "prev": null
     },
     {
-     "id": "lo:15:9",
+     "id": "hi:16:9",
      "label": "SUZAO",
-     "p": 0.0004,
+     "p": 0.1718,
      "teams": [
       9
      ],
      "groups": [
-      "lo:15"
+      "hi:16"
      ],
-     "odd": 50.0,
-     "prev": 21.81
+     "odd": 5.38,
+     "prev": null
+    },
+    {
+     "id": "hi:16:8",
+     "label": "akalim",
+     "p": 0.0763,
+     "teams": [
+      8
+     ],
+     "groups": [
+      "hi:16"
+     ],
+     "odd": 12.13,
+     "prev": null
+    },
+    {
+     "id": "hi:16:10",
+     "label": "RZabo",
+     "p": 0.2917,
+     "teams": [
+      10
+     ],
+     "groups": [
+      "hi:16"
+     ],
+     "odd": 3.17,
+     "prev": null
+    },
+    {
+     "id": "hi:16:2",
+     "label": "RaphaMansur",
+     "p": 0.2165,
+     "teams": [
+      2
+     ],
+     "groups": [
+      "hi:16"
+     ],
+     "odd": 4.27,
+     "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "lo:16",
+   "kind": "lo",
+   "section": "Semana 16: maior e menor placar",
+   "title": "Menor placar da rodada (entre os 6 times dos playoffs)",
+   "group": null,
+   "note": null,
+   "closes_at": "2026-12-25T01:15:00Z",
+   "sels": [
+    {
+     "id": "lo:16:1",
+     "label": "fredades",
+     "p": 0.1809,
+     "teams": [
+      1
+     ],
+     "groups": [
+      "lo:16"
+     ],
+     "odd": 5.11,
+     "prev": null
+    },
+    {
+     "id": "lo:16:6",
+     "label": "urimus",
+     "p": 0.2099,
+     "teams": [
+      6
+     ],
+     "groups": [
+      "lo:16"
+     ],
+     "odd": 4.41,
+     "prev": null
+    },
+    {
+     "id": "lo:16:9",
+     "label": "SUZAO",
+     "p": 0.1402,
+     "teams": [
+      9
+     ],
+     "groups": [
+      "lo:16"
+     ],
+     "odd": 6.6,
+     "prev": null
+    },
+    {
+     "id": "lo:16:8",
+     "label": "akalim",
+     "p": 0.2865,
+     "teams": [
+      8
+     ],
+     "groups": [
+      "lo:16"
+     ],
+     "odd": 3.23,
+     "prev": null
+    },
+    {
+     "id": "lo:16:10",
+     "label": "RZabo",
+     "p": 0.0742,
+     "teams": [
+      10
+     ],
+     "groups": [
+      "lo:16"
+     ],
+     "odd": 12.47,
+     "prev": null
+    },
+    {
+     "id": "lo:16:2",
+     "label": "RaphaMansur",
+     "p": 0.1082,
+     "teams": [
+      2
+     ],
+     "groups": [
+      "lo:16"
+     ],
+     "odd": 8.55,
+     "prev": null
     }
    ],
    "open": true
@@ -1036,72 +1667,59 @@
    "title": "Campeão",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-22T01:15:00Z",
+   "closes_at": "2026-12-25T01:15:00Z",
    "sels": [
     {
      "id": "champ:1",
      "label": "fredades",
-     "p": 0.2162,
+     "p": 0.1687,
      "teams": [
       1
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 4.28,
-     "prev": 2.97
+     "odd": 5.48,
+     "prev": 4.28
     },
     {
      "id": "champ:6",
      "label": "urimus",
-     "p": 0.1943,
+     "p": 0.1568,
      "teams": [
       6
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 4.76,
-     "prev": 3.97
-    },
-    {
-     "id": "champ:9",
-     "label": "SUZAO",
-     "p": 0.0002,
-     "teams": [
-      9
-     ],
-     "groups": [
-      "lt:playoff"
-     ],
-     "odd": 50.0,
-     "prev": null
+     "odd": 5.9,
+     "prev": 4.76
     },
     {
      "id": "champ:10",
      "label": "RZabo",
-     "p": 0.3433,
+     "p": 0.3757,
      "teams": [
       10
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 2.69,
-     "prev": null
+     "odd": 2.46,
+     "prev": 2.69
     },
     {
      "id": "champ:2",
      "label": "RaphaMansur",
-     "p": 0.246,
+     "p": 0.2988,
      "teams": [
       2
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 3.76,
-     "prev": 3.16
+     "odd": 3.09,
+     "prev": 3.76
     }
    ],
    "open": true
@@ -1113,72 +1731,59 @@
    "title": "Chegar na final",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-22T01:15:00Z",
+   "closes_at": "2026-12-25T01:15:00Z",
    "sels": [
     {
      "id": "final:1",
      "label": "fredades",
-     "p": 0.4202,
+     "p": 0.3479,
      "teams": [
       1
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 2.2,
-     "prev": 1.53
+     "odd": 2.66,
+     "prev": 2.2
     },
     {
      "id": "final:6",
      "label": "urimus",
-     "p": 0.4615,
+     "p": 0.3821,
      "teams": [
       6
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 2.0,
-     "prev": 1.99
-    },
-    {
-     "id": "final:9",
-     "label": "SUZAO",
-     "p": 0.0005,
-     "teams": [
-      9
-     ],
-     "groups": [
-      "lt:playoff"
-     ],
-     "odd": 50.0,
-     "prev": null
+     "odd": 2.42,
+     "prev": 2.0
     },
     {
      "id": "final:10",
      "label": "RZabo",
-     "p": 0.5798,
+     "p": 0.6521,
      "teams": [
       10
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 1.59,
-     "prev": null
+     "odd": 1.41,
+     "prev": 1.59
     },
     {
      "id": "final:2",
      "label": "RaphaMansur",
-     "p": 0.538,
+     "p": 0.6179,
      "teams": [
       2
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 1.72,
-     "prev": 1.71
+     "odd": 1.49,
+     "prev": 1.72
     }
    ],
    "open": true
@@ -1190,72 +1795,59 @@
    "title": "Terminar em 3º",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-22T01:15:00Z",
+   "closes_at": "2026-12-25T01:15:00Z",
    "sels": [
     {
      "id": "third:1",
      "label": "fredades",
-     "p": 0.3005,
+     "p": 0.3272,
      "teams": [
       1
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 3.08,
-     "prev": 4.52
+     "odd": 2.82,
+     "prev": 3.08
     },
     {
      "id": "third:6",
      "label": "urimus",
-     "p": 0.2336,
+     "p": 0.2728,
      "teams": [
       6
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 3.96,
-     "prev": 3.24
-    },
-    {
-     "id": "third:9",
-     "label": "SUZAO",
-     "p": 0.0003,
-     "teams": [
-      9
-     ],
-     "groups": [
-      "lt:playoff"
-     ],
-     "odd": 50.0,
-     "prev": null
+     "odd": 3.39,
+     "prev": 3.96
     },
     {
      "id": "third:10",
      "label": "RZabo",
-     "p": 0.2497,
+     "p": 0.2046,
      "teams": [
       10
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 3.7,
-     "prev": null
+     "odd": 4.52,
+     "prev": 3.7
     },
     {
      "id": "third:2",
      "label": "RaphaMansur",
-     "p": 0.2159,
+     "p": 0.1954,
      "teams": [
       2
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 4.28,
-     "prev": 4.29
+     "odd": 4.73,
+     "prev": 4.28
     }
    ],
    "open": true
@@ -1267,12 +1859,12 @@
    "title": "Final exata",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-22T01:15:00Z",
+   "closes_at": "2026-12-25T01:15:00Z",
    "sels": [
     {
      "id": "exact:2-10",
      "label": "RZabo x RaphaMansur",
-     "p": 0.3122,
+     "p": 0.4033,
      "teams": [
       2,
       10
@@ -1280,13 +1872,13 @@
      "groups": [
       "lt:playoff"
      ],
-     "odd": 2.96,
-     "prev": null
+     "odd": 2.29,
+     "prev": 2.96
     },
     {
      "id": "exact:6-10",
      "label": "urimus x RZabo",
-     "p": 0.2674,
+     "p": 0.2488,
      "teams": [
       6,
       10
@@ -1294,13 +1886,13 @@
      "groups": [
       "lt:playoff"
      ],
-     "odd": 3.46,
-     "prev": null
+     "odd": 3.72,
+     "prev": 3.46
     },
     {
      "id": "exact:1-2",
      "label": "fredades x RaphaMansur",
-     "p": 0.2258,
+     "p": 0.2146,
      "teams": [
       1,
       2
@@ -1308,13 +1900,13 @@
      "groups": [
       "lt:playoff"
      ],
-     "odd": 4.1,
-     "prev": 4.09
+     "odd": 4.31,
+     "prev": 4.1
     },
     {
      "id": "exact:1-6",
      "label": "fredades x urimus",
-     "p": 0.1941,
+     "p": 0.1333,
      "teams": [
       1,
       6
@@ -1322,137 +1914,143 @@
      "groups": [
       "lt:playoff"
      ],
-     "odd": 4.76,
-     "prev": 3.32
-    },
+     "odd": 6.94,
+     "prev": 4.76
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "sp:any_ge:16:140",
+   "kind": "sp",
+   "section": "Especiais",
+   "title": "Algum time dos playoffs faz 140+ na semana 16",
+   "group": null,
+   "note": null,
+   "closes_at": "2026-12-25T01:15:00Z",
+   "sels": [
     {
-     "id": "exact:9-10",
-     "label": "SUZAO x RZabo",
-     "p": 0.0003,
+     "id": "sp:any_ge:16:140:y",
+     "label": "Sim",
+     "p": 0.2789,
      "teams": [
-      9,
-      10
+      "*"
      ],
-     "groups": [
-      "lt:playoff"
-     ],
-     "odd": 50.0,
+     "groups": [],
+     "odd": 3.31,
      "prev": null
     },
     {
-     "id": "exact:1-9",
-     "label": "fredades x SUZAO",
-     "p": 0.0002,
+     "id": "sp:any_ge:16:140:n",
+     "label": "Não",
+     "p": 0.721,
      "teams": [
-      1,
-      9
+      "*"
      ],
-     "groups": [
-      "lt:playoff"
-     ],
-     "odd": 50.0,
+     "groups": [],
+     "odd": 1.28,
      "prev": null
     }
    ],
    "open": true
   },
   {
-   "id": "sp:any_ge:15:150",
+   "id": "sp:any_ge:16:150",
    "kind": "sp",
    "section": "Especiais",
-   "title": "Algum time dos playoffs faz 150+ na semana 15",
+   "title": "Algum time dos playoffs faz 150+ na semana 16",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-22T01:15:00Z",
+   "closes_at": "2026-12-25T01:15:00Z",
    "sels": [
     {
-     "id": "sp:any_ge:15:150:y",
+     "id": "sp:any_ge:16:150:y",
      "label": "Sim",
-     "p": 0.0001,
+     "p": 0.1125,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 50.0,
+     "odd": 8.23,
      "prev": null
     },
     {
-     "id": "sp:any_ge:15:150:n",
+     "id": "sp:any_ge:16:150:n",
      "label": "Não",
-     "p": 0.9999,
+     "p": 0.8875,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 1.01,
+     "odd": 1.04,
      "prev": null
     }
    ],
    "open": true
   },
   {
-   "id": "sp:any_lt:15:70",
+   "id": "sp:any_lt:16:70",
    "kind": "sp",
    "section": "Especiais",
-   "title": "Algum time dos playoffs faz menos de 70 na semana 15",
+   "title": "Algum time dos playoffs faz menos de 70 na semana 16",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-22T01:15:00Z",
+   "closes_at": "2026-12-25T01:15:00Z",
    "sels": [
     {
-     "id": "sp:any_lt:15:70:y",
+     "id": "sp:any_lt:16:70:y",
      "label": "Sim",
-     "p": 0.0456,
+     "p": 0.3766,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 20.31,
-     "prev": 19.28
+     "odd": 2.45,
+     "prev": null
     },
     {
-     "id": "sp:any_lt:15:70:n",
+     "id": "sp:any_lt:16:70:n",
      "label": "Não",
-     "p": 0.9544,
+     "p": 0.6234,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 1.01,
-     "prev": 1.55
+     "odd": 1.48,
+     "prev": null
     }
    ],
    "open": true
   },
   {
-   "id": "sp:any_lt:15:60",
+   "id": "sp:any_lt:16:60",
    "kind": "sp",
    "section": "Especiais",
-   "title": "Algum time dos playoffs faz menos de 60 na semana 15",
+   "title": "Algum time dos playoffs faz menos de 60 na semana 16",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-22T01:15:00Z",
+   "closes_at": "2026-12-25T01:15:00Z",
    "sels": [
     {
-     "id": "sp:any_lt:15:60:y",
+     "id": "sp:any_lt:16:60:y",
      "label": "Sim",
-     "p": 0.0021,
+     "p": 0.169,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 50.0,
-     "prev": 11.93
+     "odd": 5.47,
+     "prev": null
     },
     {
-     "id": "sp:any_lt:15:60:n",
+     "id": "sp:any_lt:16:60:n",
      "label": "Não",
-     "p": 0.9979,
+     "p": 0.831,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 1.01,
+     "odd": 1.11,
      "prev": null
     }
    ],
@@ -1465,29 +2063,29 @@
    "title": "Campeão é seed 1 ou 2 (fredades ou urimus)",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-22T01:15:00Z",
+   "closes_at": "2026-12-25T01:15:00Z",
    "sels": [
     {
      "id": "sp:champ_seed12:y",
      "label": "Sim",
-     "p": 0.4106,
+     "p": 0.3255,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 2.15,
-     "prev": 1.64
+     "odd": 2.69,
+     "prev": 2.15
     },
     {
      "id": "sp:champ_seed12:n",
      "label": "Não",
-     "p": 0.5894,
+     "p": 0.6745,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 1.62,
-     "prev": 2.11
+     "odd": 1.41,
+     "prev": 1.62
     }
    ],
    "open": true
@@ -1499,29 +2097,29 @@
    "title": "Final decidida por menos de 10 pontos",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-22T01:15:00Z",
+   "closes_at": "2026-12-25T01:15:00Z",
    "sels": [
     {
      "id": "sp:final_margin_lt:10:y",
      "label": "Sim",
-     "p": 0.2465,
+     "p": 0.249,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 3.75,
-     "prev": 3.7
+     "odd": 3.71,
+     "prev": 3.75
     },
     {
      "id": "sp:final_margin_lt:10:n",
      "label": "Não",
-     "p": 0.7535,
+     "p": 0.751,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 1.22,
-     "prev": 1.23
+     "odd": 1.23,
+     "prev": 1.22
     }
    ],
    "open": true
@@ -1533,29 +2131,29 @@
    "title": "Campeão faz 120+ na final",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-22T01:15:00Z",
+   "closes_at": "2026-12-25T01:15:00Z",
    "sels": [
     {
      "id": "sp:champ_final_ge:120:y",
      "label": "Sim",
-     "p": 0.4077,
+     "p": 0.4213,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 2.15,
-     "prev": 2.57
+     "odd": 2.08,
+     "prev": 2.15
     },
     {
      "id": "sp:champ_final_ge:120:n",
      "label": "Não",
-     "p": 0.5923,
+     "p": 0.5787,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 1.62,
-     "prev": 1.44
+     "odd": 1.66,
+     "prev": 1.62
     }
    ],
    "open": true
@@ -1563,13 +2161,31 @@
  ],
  "warnings": [],
  "facts": {
-  "scores": {},
+  "scores": {
+   "15": {
+    "1": 85.0,
+    "2": 143.24,
+    "3": 97.76,
+    "4": 95.18,
+    "5": 121.3,
+    "6": 90.68,
+    "7": 60.18,
+    "8": 97.44,
+    "9": 107.56,
+    "10": 107.48,
+    "11": 61.8,
+    "12": 59.14
+   }
+  },
   "final_week": 17,
   "playoff": {
    "champion": null,
    "finalists": null,
    "third": null,
-   "out_of_title": [],
+   "out_of_title": [
+    8,
+    9
+   ],
    "r1": [
     8,
     10,
@@ -1594,6 +2210,18 @@
      1,
      6
     ]
+   },
+   "16": {
+    "playoff": [
+     1,
+     10,
+     6,
+     2,
+     8,
+     9
+    ],
+    "toilet": [],
+    "bye": []
    }
   },
   "pool": "games"
@@ -1649,17 +2277,17 @@
  "live": false,
  "projection_weight": 0.5,
  "season_mean": {
-  "1": 102.3,
-  "2": 102.4,
-  "3": 101.1,
-  "4": 93.4,
-  "5": 91.4,
-  "6": 99.5,
-  "7": 85.6,
-  "8": 94.1,
-  "9": 99.4,
-  "10": 108.4,
-  "11": 96.9,
-  "12": 90.3
+  "1": 101.3,
+  "2": 104.6,
+  "3": 100.9,
+  "4": 93.5,
+  "5": 93.0,
+  "6": 99.0,
+  "7": 84.1,
+  "8": 94.2,
+  "9": 99.8,
+  "10": 108.3,
+  "11": 94.9,
+  "12": 88.5
  }
 }
