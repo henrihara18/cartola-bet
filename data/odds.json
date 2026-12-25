@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T00:29:53Z",
+ "updated_at": "2026-12-25T06:49:12Z",
  "season": 2026,
  "week": 16,
  "league": "Cartola 2024",
@@ -7,11 +7,11 @@
   "1": {
    "name": "fredades",
    "seed": 1,
-   "exp": 102.4,
+   "exp": 102.3,
    "feito": 0,
    "jogaram": 0,
    "faltam": 8,
-   "exp_escalado": 99.5,
+   "exp_escalado": 99.4,
    "starters": [
     {
      "id": "6804",
@@ -30,7 +30,7 @@
      "name": "Christian McCaffrey",
      "pos": "RB",
      "team": "SF",
-     "proj": 16.9,
+     "proj": 16.8,
      "flag": null,
      "status": null,
      "manual": false,
@@ -120,7 +120,7 @@
     "Jeremiyah Love"
    ],
    "manuais": [],
-   "proj": 103.5
+   "proj": 103.4
   },
   "2": {
    "name": "RaphaMansur",
@@ -243,18 +243,18 @@
   "6": {
    "name": "urimus",
    "seed": 2,
-   "exp": 101.6,
+   "exp": 100.4,
    "feito": 0,
    "jogaram": 0,
    "faltam": 8,
-   "exp_escalado": 99.7,
+   "exp_escalado": 99.8,
    "starters": [
     {
      "id": "8183",
      "name": "Brock Purdy",
      "pos": "QB",
      "team": "SF",
-     "proj": 19.3,
+     "proj": 19.4,
      "flag": null,
      "status": null,
      "manual": false,
@@ -322,18 +322,6 @@
      "real": null
     },
     {
-     "id": "12474",
-     "name": "Woody Marks",
-     "pos": "RB",
-     "team": "HOU",
-     "proj": 10.2,
-     "flag": null,
-     "status": null,
-     "manual": false,
-     "played": false,
-     "real": null
-    },
-    {
      "id": "5995",
      "name": "Justice Hill",
      "pos": "RB",
@@ -344,19 +332,29 @@
      "manual": false,
      "played": false,
      "real": null
+    },
+    {
+     "id": "12514",
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "team": "TB",
+     "proj": 7.7,
+     "flag": null,
+     "status": null,
+     "manual": false,
+     "played": false,
+     "real": null
     }
    ],
    "flags": [],
    "entram": [
-    "Sam LaPorta",
-    "Woody Marks"
+    "Sam LaPorta"
    ],
    "saem": [
-    "Kyle Pitts Sr.",
-    "Emeka Egbuka"
+    "Kyle Pitts Sr."
    ],
    "manuais": [],
-   "proj": 104.1
+   "proj": 101.7
   },
   "8": {
    "name": "akalim",
@@ -481,7 +479,7 @@
    "feito": 0,
    "jogaram": 0,
    "faltam": 8,
-   "exp_escalado": 108.9,
+   "exp_escalado": 109.0,
    "starters": [
     {
      "id": "13269",
@@ -599,7 +597,7 @@
    "feito": 0,
    "jogaram": 0,
    "faltam": 8,
-   "exp_escalado": 119.1,
+   "exp_escalado": 119.0,
    "starters": [
     {
      "id": "6770",
@@ -642,7 +640,7 @@
      "name": "Jaxon Smith-Njigba",
      "pos": "WR",
      "team": "SEA",
-     "proj": 19.8,
+     "proj": 19.7,
      "flag": null,
      "status": null,
      "manual": false,
@@ -702,7 +700,7 @@
    "entram": [],
    "saem": [],
    "manuais": [],
-   "proj": 119.1
+   "proj": 119.0
   }
  },
  "markets": [
@@ -713,7 +711,7 @@
    "title": "Vencedor",
    "group": "fredades x RZabo",
    "note": "playoff, semifinal",
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "ml:16:1:10:1",
@@ -753,7 +751,7 @@
    "title": "Handicap",
    "group": "fredades x RZabo",
    "note": "playoff, semifinal",
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "hc:16:1:10:10:-11.5",
@@ -793,12 +791,12 @@
    "title": "Total de pontos",
    "group": "fredades x RZabo",
    "note": "playoff, semifinal",
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "tot:16:1:10:o:216.5",
      "label": "Over 216,5",
-     "p": 0.4959,
+     "p": 0.4945,
      "teams": [
       1,
       10
@@ -806,13 +804,13 @@
      "groups": [
       "g:16:1:10"
      ],
-     "odd": 1.86,
-     "prev": 1.87
+     "odd": 1.87,
+     "prev": 1.86
     },
     {
      "id": "tot:16:1:10:u:216.5",
      "label": "Under 216,5",
-     "p": 0.5041,
+     "p": 0.5055,
      "teams": [
       1,
       10
@@ -833,7 +831,7 @@
    "title": "Margem de vitória (pontos)",
    "group": "fredades x RZabo",
    "note": "playoff, semifinal",
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "mg:16:1:10:0-10",
@@ -901,12 +899,12 @@
    "title": "Vencedor",
    "group": "urimus x RaphaMansur",
    "note": "playoff, semifinal",
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "ml:16:6:2:6",
      "label": "urimus",
-     "p": 0.4196,
+     "p": 0.4049,
      "teams": [
       6,
       2
@@ -914,13 +912,13 @@
      "groups": [
       "g:16:6:2"
      ],
-     "odd": 2.2,
-     "prev": 2.26
+     "odd": 2.28,
+     "prev": 2.2
     },
     {
      "id": "ml:16:6:2:2",
      "label": "RaphaMansur",
-     "p": 0.5804,
+     "p": 0.5951,
      "teams": [
       6,
       2
@@ -928,8 +926,8 @@
      "groups": [
       "g:16:6:2"
      ],
-     "odd": 1.59,
-     "prev": 1.56
+     "odd": 1.55,
+     "prev": 1.59
     }
    ],
    "open": true
@@ -941,12 +939,26 @@
    "title": "Handicap",
    "group": "urimus x RaphaMansur",
    "note": "playoff, semifinal",
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
-     "id": "hc:16:6:2:2:-6.5",
-     "label": "RaphaMansur −6,5",
-     "p": 0.4982,
+     "id": "hc:16:6:2:2:-7.5",
+     "label": "RaphaMansur −7,5",
+     "p": 0.5007,
+     "teams": [
+      6,
+      2
+     ],
+     "groups": [
+      "g:16:6:2"
+     ],
+     "odd": 1.84,
+     "prev": null
+    },
+    {
+     "id": "hc:16:6:2:6:+7.5",
+     "label": "urimus +7,5",
+     "p": 0.4993,
      "teams": [
       6,
       2
@@ -956,11 +968,37 @@
      ],
      "odd": 1.85,
      "prev": null
+    }
+   ],
+   "open": true
+  },
+  {
+   "id": "tot:16:6:2",
+   "kind": "tot",
+   "section": "Semana 16: jogos",
+   "title": "Total de pontos",
+   "group": "urimus x RaphaMansur",
+   "note": "playoff, semifinal",
+   "closes_at": "2026-12-25T18:00:00Z",
+   "sels": [
+    {
+     "id": "tot:16:6:2:o:208.5",
+     "label": "Over 208,5",
+     "p": 0.4973,
+     "teams": [
+      6,
+      2
+     ],
+     "groups": [
+      "g:16:6:2"
+     ],
+     "odd": 1.86,
+     "prev": null
     },
     {
-     "id": "hc:16:6:2:6:+6.5",
-     "label": "urimus +6,5",
-     "p": 0.5018,
+     "id": "tot:16:6:2:u:208.5",
+     "label": "Under 208,5",
+     "p": 0.5027,
      "teams": [
       6,
       2
@@ -975,58 +1013,18 @@
    "open": true
   },
   {
-   "id": "tot:16:6:2",
-   "kind": "tot",
-   "section": "Semana 16: jogos",
-   "title": "Total de pontos",
-   "group": "urimus x RaphaMansur",
-   "note": "playoff, semifinal",
-   "closes_at": "2026-12-25T01:15:00Z",
-   "sels": [
-    {
-     "id": "tot:16:6:2:o:209.5",
-     "label": "Over 209,5",
-     "p": 0.5,
-     "teams": [
-      6,
-      2
-     ],
-     "groups": [
-      "g:16:6:2"
-     ],
-     "odd": 1.85,
-     "prev": null
-    },
-    {
-     "id": "tot:16:6:2:u:209.5",
-     "label": "Under 209,5",
-     "p": 0.5,
-     "teams": [
-      6,
-      2
-     ],
-     "groups": [
-      "g:16:6:2"
-     ],
-     "odd": 1.85,
-     "prev": null
-    }
-   ],
-   "open": true
-  },
-  {
    "id": "mg:16:6:2",
    "kind": "mg",
    "section": "Semana 16: jogos",
    "title": "Margem de vitória (pontos)",
    "group": "urimus x RaphaMansur",
    "note": "playoff, semifinal",
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "mg:16:6:2:0-10",
      "label": "Até 10",
-     "p": 0.2459,
+     "p": 0.2445,
      "teams": [
       6,
       2
@@ -1034,13 +1032,13 @@
      "groups": [
       "g:16:6:2"
      ],
-     "odd": 3.76,
-     "prev": 3.78
+     "odd": 3.78,
+     "prev": 3.76
     },
     {
      "id": "mg:16:6:2:10-25",
      "label": "De 10 a 25",
-     "p": 0.3221,
+     "p": 0.3196,
      "teams": [
       6,
       2
@@ -1048,13 +1046,13 @@
      "groups": [
       "g:16:6:2"
      ],
-     "odd": 2.87,
-     "prev": 2.89
+     "odd": 2.89,
+     "prev": 2.87
     },
     {
      "id": "mg:16:6:2:25-40",
      "label": "De 25 a 40",
-     "p": 0.224,
+     "p": 0.2243,
      "teams": [
       6,
       2
@@ -1062,13 +1060,13 @@
      "groups": [
       "g:16:6:2"
      ],
-     "odd": 4.13,
-     "prev": 4.12
+     "odd": 4.12,
+     "prev": 4.13
     },
     {
      "id": "mg:16:6:2:40-",
      "label": "Mais de 40",
-     "p": 0.2081,
+     "p": 0.2116,
      "teams": [
       6,
       2
@@ -1076,8 +1074,8 @@
      "groups": [
       "g:16:6:2"
      ],
-     "odd": 4.45,
-     "prev": 4.39
+     "odd": 4.37,
+     "prev": 4.45
     }
    ],
    "open": true
@@ -1089,7 +1087,7 @@
    "title": "Vencedor",
    "group": "akalim x SUZAO",
    "note": "playoff, disputa de 5º lugar",
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "ml:16:8:9:8",
@@ -1129,7 +1127,7 @@
    "title": "Handicap",
    "group": "akalim x SUZAO",
    "note": "playoff, disputa de 5º lugar",
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "hc:16:8:9:9:-5.5",
@@ -1169,7 +1167,7 @@
    "title": "Total de pontos",
    "group": "akalim x SUZAO",
    "note": "playoff, disputa de 5º lugar",
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "tot:16:8:9:o:206.5",
@@ -1209,7 +1207,7 @@
    "title": "Margem de vitória (pontos)",
    "group": "akalim x SUZAO",
    "note": "playoff, disputa de 5º lugar",
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "mg:16:8:9:0-10",
@@ -1277,23 +1275,23 @@
    "title": "fredades",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "pts:16:1:o:102.5",
      "label": "Over 102,5",
-     "p": 0.4987,
+     "p": 0.4977,
      "teams": [
       1
      ],
      "groups": [],
-     "odd": 1.85,
-     "prev": null
+     "odd": 1.86,
+     "prev": 1.85
     },
     {
      "id": "pts:16:1:u:102.5",
      "label": "Under 102,5",
-     "p": 0.5013,
+     "p": 0.5023,
      "teams": [
       1
      ],
@@ -1311,28 +1309,28 @@
    "title": "urimus",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
-     "id": "pts:16:6:o:101.5",
-     "label": "Over 101,5",
-     "p": 0.5021,
-     "teams": [
-      6
-     ],
-     "groups": [],
-     "odd": 1.84,
-     "prev": null
-    },
-    {
-     "id": "pts:16:6:u:101.5",
-     "label": "Under 101,5",
-     "p": 0.4979,
+     "id": "pts:16:6:o:100.5",
+     "label": "Over 100,5",
+     "p": 0.4985,
      "teams": [
       6
      ],
      "groups": [],
      "odd": 1.85,
+     "prev": null
+    },
+    {
+     "id": "pts:16:6:u:100.5",
+     "label": "Under 100,5",
+     "p": 0.5015,
+     "teams": [
+      6
+     ],
+     "groups": [],
+     "odd": 1.84,
      "prev": null
     }
    ],
@@ -1345,7 +1343,7 @@
    "title": "SUZAO",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "pts:16:9:o:106.5",
@@ -1379,7 +1377,7 @@
    "title": "akalim",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "pts:16:8:o:100.5",
@@ -1413,23 +1411,23 @@
    "title": "RZabo",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "pts:16:10:o:113.5",
      "label": "Over 113,5",
-     "p": 0.5041,
+     "p": 0.5031,
      "teams": [
       10
      ],
      "groups": [],
-     "odd": 1.83,
-     "prev": 1.84
+     "odd": 1.84,
+     "prev": 1.83
     },
     {
      "id": "pts:16:10:u:113.5",
      "label": "Under 113,5",
-     "p": 0.4959,
+     "p": 0.4969,
      "teams": [
       10
      ],
@@ -1447,7 +1445,7 @@
    "title": "RaphaMansur",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "pts:16:2:o:107.5",
@@ -1481,85 +1479,85 @@
    "title": "Maior placar da rodada (entre os 6 times dos playoffs)",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "hi:16:1",
      "label": "fredades",
-     "p": 0.129,
+     "p": 0.1301,
      "teams": [
       1
      ],
      "groups": [
       "hi:16"
      ],
-     "odd": 7.17,
-     "prev": 7.09
+     "odd": 7.11,
+     "prev": 7.17
     },
     {
      "id": "hi:16:6",
      "label": "urimus",
-     "p": 0.1218,
+     "p": 0.1133,
      "teams": [
       6
      ],
      "groups": [
       "hi:16"
      ],
-     "odd": 7.6,
-     "prev": 8.02
+     "odd": 8.17,
+     "prev": 7.6
     },
     {
      "id": "hi:16:9",
      "label": "SUZAO",
-     "p": 0.1685,
+     "p": 0.1705,
      "teams": [
       9
      ],
      "groups": [
       "hi:16"
      ],
-     "odd": 5.49,
-     "prev": 5.43
+     "odd": 5.43,
+     "prev": 5.49
     },
     {
      "id": "hi:16:8",
      "label": "akalim",
-     "p": 0.1142,
+     "p": 0.1156,
      "teams": [
       8
      ],
      "groups": [
       "hi:16"
      ],
-     "odd": 8.1,
-     "prev": 8.04
+     "odd": 8.01,
+     "prev": 8.1
     },
     {
      "id": "hi:16:10",
      "label": "RZabo",
-     "p": 0.2762,
+     "p": 0.2781,
      "teams": [
       10
      ],
      "groups": [
       "hi:16"
      ],
-     "odd": 3.35,
-     "prev": 3.31
+     "odd": 3.33,
+     "prev": 3.35
     },
     {
      "id": "hi:16:2",
      "label": "RaphaMansur",
-     "p": 0.1903,
+     "p": 0.1925,
      "teams": [
       2
      ],
      "groups": [
       "hi:16"
      ],
-     "odd": 4.86,
-     "prev": 4.81
+     "odd": 4.81,
+     "prev": 4.86
     }
    ],
    "open": true
@@ -1571,85 +1569,85 @@
    "title": "Menor placar da rodada (entre os 6 times dos playoffs)",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "lo:16:1",
      "label": "fredades",
-     "p": 0.1968,
+     "p": 0.1939,
      "teams": [
       1
      ],
      "groups": [
       "lo:16"
      ],
-     "odd": 4.7,
-     "prev": 4.77
+     "odd": 4.77,
+     "prev": 4.7
     },
     {
      "id": "lo:16:6",
      "label": "urimus",
-     "p": 0.2089,
+     "p": 0.2219,
      "teams": [
       6
      ],
      "groups": [
       "lo:16"
      ],
-     "odd": 4.43,
-     "prev": 4.22
+     "odd": 4.17,
+     "prev": 4.43
     },
     {
      "id": "lo:16:9",
      "label": "SUZAO",
-     "p": 0.1538,
+     "p": 0.1512,
      "teams": [
       9
      ],
      "groups": [
       "lo:16"
      ],
-     "odd": 6.01,
-     "prev": 6.1
+     "odd": 6.12,
+     "prev": 6.01
     },
     {
      "id": "lo:16:8",
      "label": "akalim",
-     "p": 0.2195,
+     "p": 0.216,
      "teams": [
       8
      ],
      "groups": [
       "lo:16"
      ],
-     "odd": 4.21,
-     "prev": 4.26
+     "odd": 4.28,
+     "prev": 4.21
     },
     {
      "id": "lo:16:10",
      "label": "RZabo",
-     "p": 0.0863,
+     "p": 0.0848,
      "teams": [
       10
      ],
      "groups": [
       "lo:16"
      ],
-     "odd": 10.73,
-     "prev": 10.8
+     "odd": 10.92,
+     "prev": 10.73
     },
     {
      "id": "lo:16:2",
      "label": "RaphaMansur",
-     "p": 0.1348,
+     "p": 0.1322,
      "teams": [
       2
      ],
      "groups": [
       "lo:16"
      ],
-     "odd": 6.86,
-     "prev": 6.98
+     "odd": 7.0,
+     "prev": 6.86
     }
    ],
    "open": true
@@ -1661,59 +1659,59 @@
    "title": "Campeão",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "champ:1",
      "label": "fredades",
-     "p": 0.1741,
+     "p": 0.1738,
      "teams": [
       1
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 5.31,
-     "prev": 5.3
+     "odd": 5.32,
+     "prev": 5.31
     },
     {
      "id": "champ:6",
      "label": "urimus",
-     "p": 0.1728,
+     "p": 0.1665,
      "teams": [
       6
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 5.35,
-     "prev": 5.51
+     "odd": 5.55,
+     "prev": 5.35
     },
     {
      "id": "champ:10",
      "label": "RZabo",
-     "p": 0.3721,
+     "p": 0.3717,
      "teams": [
       10
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 2.48,
-     "prev": 2.49
+     "odd": 2.49,
+     "prev": 2.48
     },
     {
      "id": "champ:2",
      "label": "RaphaMansur",
-     "p": 0.281,
+     "p": 0.288,
      "teams": [
       2
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 3.29,
-     "prev": 3.23
+     "odd": 3.21,
+     "prev": 3.29
     }
    ],
    "open": true
@@ -1725,7 +1723,7 @@
    "title": "Chegar na final",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "final:1",
@@ -1743,15 +1741,15 @@
     {
      "id": "final:6",
      "label": "urimus",
-     "p": 0.4196,
+     "p": 0.4049,
      "teams": [
       6
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 2.2,
-     "prev": 2.26
+     "odd": 2.28,
+     "prev": 2.2
     },
     {
      "id": "final:10",
@@ -1769,15 +1767,15 @@
     {
      "id": "final:2",
      "label": "RaphaMansur",
-     "p": 0.5804,
+     "p": 0.5951,
      "teams": [
       2
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 1.59,
-     "prev": 1.56
+     "odd": 1.55,
+     "prev": 1.59
     }
    ],
    "open": true
@@ -1789,59 +1787,59 @@
    "title": "Terminar em 3º",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "third:1",
      "label": "fredades",
-     "p": 0.3208,
+     "p": 0.3215,
      "teams": [
       1
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 2.88,
-     "prev": 2.87
+     "odd": 2.87,
+     "prev": 2.88
     },
     {
      "id": "third:6",
      "label": "urimus",
-     "p": 0.2561,
+     "p": 0.2625,
      "teams": [
       6
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 3.61,
-     "prev": 3.54
+     "odd": 3.52,
+     "prev": 3.61
     },
     {
      "id": "third:10",
      "label": "RZabo",
-     "p": 0.2089,
+     "p": 0.2092,
      "teams": [
       10
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 4.43,
-     "prev": 4.4
+     "odd": 4.42,
+     "prev": 4.43
     },
     {
      "id": "third:2",
      "label": "RaphaMansur",
-     "p": 0.2142,
+     "p": 0.2068,
      "teams": [
       2
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 4.32,
-     "prev": 4.44
+     "odd": 4.47,
+     "prev": 4.32
     }
    ],
    "open": true
@@ -1853,12 +1851,12 @@
    "title": "Final exata",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "exact:2-10",
      "label": "RZabo x RaphaMansur",
-     "p": 0.374,
+     "p": 0.3834,
      "teams": [
       2,
       10
@@ -1866,13 +1864,13 @@
      "groups": [
       "lt:playoff"
      ],
-     "odd": 2.47,
-     "prev": 2.43
+     "odd": 2.41,
+     "prev": 2.47
     },
     {
      "id": "exact:6-10",
      "label": "urimus x RZabo",
-     "p": 0.2691,
+     "p": 0.2597,
      "teams": [
       6,
       10
@@ -1880,13 +1878,13 @@
      "groups": [
       "lt:playoff"
      ],
-     "odd": 3.44,
-     "prev": 3.54
+     "odd": 3.56,
+     "prev": 3.44
     },
     {
      "id": "exact:1-2",
      "label": "fredades x RaphaMansur",
-     "p": 0.2064,
+     "p": 0.2116,
      "teams": [
       1,
       2
@@ -1894,13 +1892,13 @@
      "groups": [
       "lt:playoff"
      ],
-     "odd": 4.48,
-     "prev": 4.37
+     "odd": 4.37,
+     "prev": 4.48
     },
     {
      "id": "exact:1-6",
      "label": "fredades x urimus",
-     "p": 0.1505,
+     "p": 0.1452,
      "teams": [
       1,
       6
@@ -1908,8 +1906,8 @@
      "groups": [
       "lt:playoff"
      ],
-     "odd": 6.15,
-     "prev": 6.3
+     "odd": 6.37,
+     "prev": 6.15
     }
    ],
    "open": true
@@ -1921,29 +1919,29 @@
    "title": "Algum time dos playoffs faz 140+ na semana 16",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "sp:any_ge:16:140:y",
      "label": "Sim",
-     "p": 0.3213,
+     "p": 0.3176,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 2.88,
-     "prev": 2.91
+     "odd": 2.91,
+     "prev": 2.88
     },
     {
      "id": "sp:any_ge:16:140:n",
      "label": "Não",
-     "p": 0.6787,
+     "p": 0.6824,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 1.36,
-     "prev": 1.35
+     "odd": 1.35,
+     "prev": 1.36
     }
    ],
    "open": true
@@ -1955,23 +1953,23 @@
    "title": "Algum time dos playoffs faz 150+ na semana 16",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "sp:any_ge:16:150:y",
      "label": "Sim",
-     "p": 0.1341,
+     "p": 0.1321,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 6.9,
-     "prev": 7.01
+     "odd": 7.0,
+     "prev": 6.9
     },
     {
      "id": "sp:any_ge:16:150:n",
      "label": "Não",
-     "p": 0.8659,
+     "p": 0.8679,
      "teams": [
       "*"
      ],
@@ -1989,29 +1987,29 @@
    "title": "Algum time dos playoffs faz menos de 70 na semana 16",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "sp:any_lt:16:70:y",
      "label": "Sim",
-     "p": 0.2977,
+     "p": 0.3045,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 3.11,
-     "prev": 3.05
+     "odd": 3.04,
+     "prev": 3.11
     },
     {
      "id": "sp:any_lt:16:70:n",
      "label": "Não",
-     "p": 0.7023,
+     "p": 0.6955,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 1.31,
-     "prev": 1.32
+     "odd": 1.33,
+     "prev": 1.31
     }
    ],
    "open": true
@@ -2023,23 +2021,23 @@
    "title": "Algum time dos playoffs faz menos de 60 na semana 16",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "sp:any_lt:16:60:y",
      "label": "Sim",
-     "p": 0.1216,
+     "p": 0.1251,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 7.61,
-     "prev": 7.42
+     "odd": 7.39,
+     "prev": 7.61
     },
     {
      "id": "sp:any_lt:16:60:n",
      "label": "Não",
-     "p": 0.8784,
+     "p": 0.8749,
      "teams": [
       "*"
      ],
@@ -2057,29 +2055,29 @@
    "title": "Campeão é seed 1 ou 2 (fredades ou urimus)",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "sp:champ_seed12:y",
      "label": "Sim",
-     "p": 0.3469,
+     "p": 0.3403,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 2.53,
-     "prev": 2.56
+     "odd": 2.58,
+     "prev": 2.53
     },
     {
      "id": "sp:champ_seed12:n",
      "label": "Não",
-     "p": 0.6531,
+     "p": 0.6597,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 1.45,
-     "prev": 1.44
+     "odd": 1.44,
+     "prev": 1.45
     }
    ],
    "open": true
@@ -2091,23 +2089,23 @@
    "title": "Final decidida por menos de 10 pontos",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "sp:final_margin_lt:10:y",
      "label": "Sim",
-     "p": 0.2488,
+     "p": 0.2489,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 3.72,
-     "prev": 3.71
+     "odd": 3.71,
+     "prev": 3.72
     },
     {
      "id": "sp:final_margin_lt:10:n",
      "label": "Não",
-     "p": 0.7512,
+     "p": 0.7511,
      "teams": [
       "*"
      ],
@@ -2125,12 +2123,12 @@
    "title": "Campeão faz 120+ na final",
    "group": null,
    "note": null,
-   "closes_at": "2026-12-25T01:15:00Z",
+   "closes_at": "2026-12-25T18:00:00Z",
    "sels": [
     {
      "id": "sp:champ_final_ge:120:y",
      "label": "Sim",
-     "p": 0.4186,
+     "p": 0.4192,
      "teams": [
       "*"
      ],
@@ -2141,7 +2139,7 @@
     {
      "id": "sp:champ_final_ge:120:n",
      "label": "Não",
-     "p": 0.5814,
+     "p": 0.5808,
      "teams": [
       "*"
      ],
