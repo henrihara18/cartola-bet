@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T09:41:43Z",
+ "updated_at": "2026-12-31T17:38:48Z",
  "season": 2026,
  "week": 17,
  "league": "Cartola 2024",
@@ -7,18 +7,18 @@
   "1": {
    "name": "fredades",
    "seed": 1,
-   "exp": 103.0,
+   "exp": 103.3,
    "feito": 0,
    "jogaram": 0,
    "faltam": 8,
-   "exp_escalado": 105.2,
+   "exp_escalado": 105.7,
    "starters": [
     {
      "id": "6804",
      "name": "Jordan Love",
      "pos": "QB",
      "team": "GB",
-     "proj": 17.5,
+     "proj": 17.8,
      "flag": null,
      "status": null,
      "manual": false,
@@ -30,7 +30,7 @@
      "name": "Christian McCaffrey",
      "pos": "RB",
      "team": "SF",
-     "proj": 19.8,
+     "proj": 19.7,
      "flag": null,
      "status": null,
      "manual": false,
@@ -54,7 +54,7 @@
      "name": "Matthew Golden",
      "pos": "WR",
      "team": "GB",
-     "proj": 13.1,
+     "proj": 13.5,
      "flag": null,
      "status": null,
      "manual": false,
@@ -102,7 +102,7 @@
      "name": "Samaje Perine",
      "pos": "RB",
      "team": "CIN",
-     "proj": 9.6,
+     "proj": 9.5,
      "flag": null,
      "status": null,
      "manual": false,
@@ -114,23 +114,23 @@
    "entram": [],
    "saem": [],
    "manuais": [],
-   "proj": 105.2
+   "proj": 105.7
   },
   "2": {
    "name": "RaphaMansur",
    "seed": 6,
-   "exp": 108.9,
+   "exp": 108.8,
    "feito": 0,
    "jogaram": 0,
    "faltam": 8,
-   "exp_escalado": 111.6,
+   "exp_escalado": 111.0,
    "starters": [
     {
      "id": "3294",
      "name": "Dak Prescott",
      "pos": "QB",
      "team": "DAL",
-     "proj": 20.9,
+     "proj": 21.2,
      "flag": null,
      "status": null,
      "manual": false,
@@ -150,11 +150,11 @@
      "real": null
     },
     {
-     "id": "5850",
-     "name": "Josh Jacobs",
+     "id": "12527",
+     "name": "Ashton Jeanty",
      "pos": "RB",
-     "team": "GB",
-     "proj": 13.9,
+     "team": "LV",
+     "proj": 13.7,
      "flag": null,
      "status": null,
      "manual": false,
@@ -178,7 +178,7 @@
      "name": "Luther Burden III",
      "pos": "WR",
      "team": "CHI",
-     "proj": 11.8,
+     "proj": 11.7,
      "flag": null,
      "status": null,
      "manual": false,
@@ -198,11 +198,11 @@
      "real": null
     },
     {
-     "id": "12527",
-     "name": "Ashton Jeanty",
+     "id": "5850",
+     "name": "Josh Jacobs",
      "pos": "RB",
-     "team": "LV",
-     "proj": 13.7,
+     "team": "GB",
+     "proj": 13.6,
      "flag": null,
      "status": null,
      "manual": false,
@@ -232,12 +232,12 @@
     "Pat Bryant"
    ],
    "manuais": [],
-   "proj": 113.5
+   "proj": 113.4
   },
   "6": {
    "name": "urimus",
    "seed": 2,
-   "exp": 97.8,
+   "exp": 97.7,
    "feito": 0,
    "jogaram": 0,
    "faltam": 8,
@@ -260,7 +260,7 @@
      "name": "Chuba Hubbard",
      "pos": "RB",
      "team": "CAR",
-     "proj": 15.5,
+     "proj": 15.4,
      "flag": null,
      "status": null,
      "manual": false,
@@ -308,7 +308,7 @@
      "name": "Sam LaPorta",
      "pos": "TE",
      "team": "DET",
-     "proj": 8.1,
+     "proj": 8.0,
      "flag": null,
      "status": null,
      "manual": false,
@@ -320,7 +320,7 @@
      "name": "Justice Hill",
      "pos": "RB",
      "team": "BAL",
-     "proj": 10.3,
+     "proj": 10.4,
      "flag": null,
      "status": null,
      "manual": false,
@@ -332,7 +332,7 @@
      "name": "Woody Marks",
      "pos": "RB",
      "team": "HOU",
-     "proj": 9.1,
+     "proj": 8.9,
      "flag": null,
      "status": null,
      "manual": false,
@@ -350,12 +350,12 @@
     "Emeka Egbuka"
    ],
    "manuais": [],
-   "proj": 96.3
+   "proj": 96.0
   },
   "8": {
    "name": "akalim",
    "seed": 4,
-   "exp": 102.6,
+   "exp": 102.7,
    "feito": 0,
    "jogaram": 0,
    "faltam": 8,
@@ -378,7 +378,7 @@
      "name": "D'Andre Swift",
      "pos": "RB",
      "team": "CHI",
-     "proj": 15.7,
+     "proj": 15.6,
      "flag": null,
      "status": null,
      "manual": false,
@@ -390,7 +390,7 @@
      "name": "Sean Tucker",
      "pos": "RB",
      "team": "TB",
-     "proj": 14.9,
+     "proj": 14.8,
      "flag": null,
      "status": null,
      "manual": false,
@@ -414,7 +414,7 @@
      "name": "Konata Mumpfield",
      "pos": "WR",
      "team": "LAR",
-     "proj": 10.3,
+     "proj": 10.4,
      "flag": null,
      "status": null,
      "manual": false,
@@ -426,7 +426,7 @@
      "name": "Harold Fannin Jr.",
      "pos": "TE",
      "team": "CLE",
-     "proj": 9.8,
+     "proj": 9.9,
      "flag": null,
      "status": null,
      "manual": false,
@@ -450,7 +450,7 @@
      "name": "Denzel Boston",
      "pos": "WR",
      "team": "CLE",
-     "proj": 9.6,
+     "proj": 9.7,
      "flag": null,
      "status": null,
      "manual": false,
@@ -468,7 +468,7 @@
     "Jacory Croskey-Merritt"
    ],
    "manuais": [],
-   "proj": 109.0
+   "proj": 109.1
   },
   "9": {
    "name": "SUZAO",
@@ -484,7 +484,7 @@
      "name": "Fernando Mendoza",
      "pos": "QB",
      "team": "LV",
-     "proj": 20.4,
+     "proj": 20.3,
      "flag": null,
      "status": null,
      "manual": false,
@@ -496,7 +496,7 @@
      "name": "Jahmyr Gibbs",
      "pos": "RB",
      "team": "DET",
-     "proj": 22.8,
+     "proj": 22.6,
      "flag": null,
      "status": null,
      "manual": false,
@@ -520,7 +520,7 @@
      "name": "Zay Flowers",
      "pos": "WR",
      "team": "BAL",
-     "proj": 14.3,
+     "proj": 14.4,
      "flag": null,
      "status": null,
      "manual": false,
@@ -532,7 +532,7 @@
      "name": "Malik Nabers",
      "pos": "WR",
      "team": "NYG",
-     "proj": 13.6,
+     "proj": 13.5,
      "flag": null,
      "status": null,
      "manual": false,
@@ -556,7 +556,7 @@
      "name": "Christian Watson",
      "pos": "WR",
      "team": "GB",
-     "proj": 13.1,
+     "proj": 13.5,
      "flag": null,
      "status": null,
      "manual": false,
@@ -568,7 +568,7 @@
      "name": "Rome Odunze",
      "pos": "WR",
      "team": "CHI",
-     "proj": 12.2,
+     "proj": 12.1,
      "flag": null,
      "status": null,
      "manual": false,
@@ -585,18 +585,18 @@
   "10": {
    "name": "RZabo",
    "seed": 5,
-   "exp": 116.9,
+   "exp": 116.8,
    "feito": 0,
    "jogaram": 0,
    "faltam": 8,
-   "exp_escalado": 124.5,
+   "exp_escalado": 124.2,
    "starters": [
     {
      "id": "6770",
      "name": "Joe Burrow",
      "pos": "QB",
      "team": "CIN",
-     "proj": 25.1,
+     "proj": 24.7,
      "flag": null,
      "status": null,
      "manual": false,
@@ -608,7 +608,7 @@
      "name": "Blake Corum",
      "pos": "RB",
      "team": "LAR",
-     "proj": 16.2,
+     "proj": 16.3,
      "flag": null,
      "status": null,
      "manual": false,
@@ -620,7 +620,7 @@
      "name": "Javonte Williams",
      "pos": "RB",
      "team": "DAL",
-     "proj": 13.6,
+     "proj": 13.8,
      "flag": null,
      "status": null,
      "manual": false,
@@ -644,7 +644,7 @@
      "name": "Tee Higgins",
      "pos": "WR",
      "team": "CIN",
-     "proj": 15.8,
+     "proj": 15.3,
      "flag": null,
      "status": null,
      "manual": false,
@@ -656,7 +656,7 @@
      "name": "Brock Bowers",
      "pos": "TE",
      "team": "LV",
-     "proj": 15.7,
+     "proj": 16.0,
      "flag": null,
      "status": null,
      "manual": false,
@@ -668,7 +668,7 @@
      "name": "Antonio Williams",
      "pos": "WR",
      "team": "WAS",
-     "proj": 8.7,
+     "proj": 8.8,
      "flag": null,
      "status": null,
      "manual": false,
@@ -696,7 +696,7 @@
     "RJ Harvey"
    ],
    "manuais": [],
-   "proj": 125.1
+   "proj": 124.9
   }
  },
  "markets": [
@@ -712,7 +712,7 @@
     {
      "id": "ml:17:10:6:10",
      "label": "RZabo",
-     "p": 0.7289,
+     "p": 0.7294,
      "teams": [
       10,
       6
@@ -720,13 +720,13 @@
      "groups": [
       "g:17:10:6"
      ],
-     "odd": 1.27,
-     "prev": 1.26
+     "odd": 1.26,
+     "prev": 1.27
     },
     {
      "id": "ml:17:10:6:6",
      "label": "urimus",
-     "p": 0.2711,
+     "p": 0.2706,
      "teams": [
       10,
       6
@@ -734,8 +734,8 @@
      "groups": [
       "g:17:10:6"
      ],
-     "odd": 3.41,
-     "prev": 3.42
+     "odd": 3.42,
+     "prev": 3.41
     }
    ],
    "open": true
@@ -752,7 +752,7 @@
     {
      "id": "hc:17:10:6:10:-19.5",
      "label": "RZabo −19,5",
-     "p": 0.4935,
+     "p": 0.4942,
      "teams": [
       10,
       6
@@ -766,7 +766,7 @@
     {
      "id": "hc:17:10:6:6:+19.5",
      "label": "urimus +19,5",
-     "p": 0.5065,
+     "p": 0.5058,
      "teams": [
       10,
       6
@@ -774,8 +774,8 @@
      "groups": [
       "g:17:10:6"
      ],
-     "odd": 1.82,
-     "prev": 1.83
+     "odd": 1.83,
+     "prev": 1.82
     }
    ],
    "open": true
@@ -792,7 +792,7 @@
     {
      "id": "tot:17:10:6:o:214.5",
      "label": "Over 214,5",
-     "p": 0.5034,
+     "p": 0.5002,
      "teams": [
       10,
       6
@@ -800,13 +800,13 @@
      "groups": [
       "g:17:10:6"
      ],
-     "odd": 1.83,
-     "prev": 1.84
+     "odd": 1.85,
+     "prev": 1.83
     },
     {
      "id": "tot:17:10:6:u:214.5",
      "label": "Under 214,5",
-     "p": 0.4966,
+     "p": 0.4998,
      "teams": [
       10,
       6
@@ -814,8 +814,8 @@
      "groups": [
       "g:17:10:6"
      ],
-     "odd": 1.86,
-     "prev": 1.85
+     "odd": 1.85,
+     "prev": 1.86
     }
    ],
    "open": true
@@ -832,7 +832,7 @@
     {
      "id": "mg:17:10:6:0-10",
      "label": "Até 10",
-     "p": 0.2099,
+     "p": 0.2097,
      "teams": [
       10,
       6
@@ -846,7 +846,7 @@
     {
      "id": "mg:17:10:6:10-25",
      "label": "De 10 a 25",
-     "p": 0.288,
+     "p": 0.2879,
      "teams": [
       10,
       6
@@ -860,7 +860,7 @@
     {
      "id": "mg:17:10:6:25-40",
      "label": "De 25 a 40",
-     "p": 0.2227,
+     "p": 0.2226,
      "teams": [
       10,
       6
@@ -874,7 +874,7 @@
     {
      "id": "mg:17:10:6:40-",
      "label": "Mais de 40",
-     "p": 0.2794,
+     "p": 0.2798,
      "teams": [
       10,
       6
@@ -882,8 +882,8 @@
      "groups": [
       "g:17:10:6"
      ],
-     "odd": 3.31,
-     "prev": 3.3
+     "odd": 3.3,
+     "prev": 3.31
     }
    ],
    "open": true
@@ -900,7 +900,7 @@
     {
      "id": "ml:17:1:2:1",
      "label": "fredades",
-     "p": 0.426,
+     "p": 0.4298,
      "teams": [
       1,
       2
@@ -908,13 +908,13 @@
      "groups": [
       "g:17:1:2"
      ],
-     "odd": 2.17,
-     "prev": 2.2
+     "odd": 2.15,
+     "prev": 2.17
     },
     {
      "id": "ml:17:1:2:2",
      "label": "RaphaMansur",
-     "p": 0.574,
+     "p": 0.5702,
      "teams": [
       1,
       2
@@ -922,8 +922,8 @@
      "groups": [
       "g:17:1:2"
      ],
-     "odd": 1.61,
-     "prev": 1.59
+     "odd": 1.62,
+     "prev": 1.61
     }
    ],
    "open": true
@@ -940,7 +940,7 @@
     {
      "id": "hc:17:1:2:2:-5.5",
      "label": "RaphaMansur −5,5",
-     "p": 0.5038,
+     "p": 0.4997,
      "teams": [
       1,
       2
@@ -948,13 +948,13 @@
      "groups": [
       "g:17:1:2"
      ],
-     "odd": 1.83,
-     "prev": null
+     "odd": 1.85,
+     "prev": 1.83
     },
     {
      "id": "hc:17:1:2:1:+5.5",
      "label": "fredades +5,5",
-     "p": 0.4962,
+     "p": 0.5003,
      "teams": [
       1,
       2
@@ -962,8 +962,8 @@
      "groups": [
       "g:17:1:2"
      ],
-     "odd": 1.86,
-     "prev": null
+     "odd": 1.85,
+     "prev": 1.86
     }
    ],
    "open": true
@@ -978,9 +978,23 @@
    "closes_at": "2027-01-01T01:15:00Z",
    "sels": [
     {
-     "id": "tot:17:1:2:o:211.5",
-     "label": "Over 211,5",
-     "p": 0.5053,
+     "id": "tot:17:1:2:o:212.5",
+     "label": "Over 212,5",
+     "p": 0.4952,
+     "teams": [
+      1,
+      2
+     ],
+     "groups": [
+      "g:17:1:2"
+     ],
+     "odd": 1.86,
+     "prev": null
+    },
+    {
+     "id": "tot:17:1:2:u:212.5",
+     "label": "Under 212,5",
+     "p": 0.5048,
      "teams": [
       1,
       2
@@ -989,21 +1003,7 @@
       "g:17:1:2"
      ],
      "odd": 1.83,
-     "prev": 1.85
-    },
-    {
-     "id": "tot:17:1:2:u:211.5",
-     "label": "Under 211,5",
-     "p": 0.4947,
-     "teams": [
-      1,
-      2
-     ],
-     "groups": [
-      "g:17:1:2"
-     ],
-     "odd": 1.87,
-     "prev": 1.86
+     "prev": null
     }
    ],
    "open": true
@@ -1020,7 +1020,7 @@
     {
      "id": "mg:17:1:2:0-10",
      "label": "Até 10",
-     "p": 0.2494,
+     "p": 0.2497,
      "teams": [
       1,
       2
@@ -1028,13 +1028,13 @@
      "groups": [
       "g:17:1:2"
      ],
-     "odd": 3.71,
-     "prev": 3.72
+     "odd": 3.7,
+     "prev": 3.71
     },
     {
      "id": "mg:17:1:2:10-25",
      "label": "De 10 a 25",
-     "p": 0.3225,
+     "p": 0.3233,
      "teams": [
       1,
       2
@@ -1042,13 +1042,13 @@
      "groups": [
       "g:17:1:2"
      ],
-     "odd": 2.87,
-     "prev": 2.86
+     "odd": 2.86,
+     "prev": 2.87
     },
     {
      "id": "mg:17:1:2:25-40",
      "label": "De 25 a 40",
-     "p": 0.2216,
+     "p": 0.2214,
      "teams": [
       1,
       2
@@ -1056,13 +1056,13 @@
      "groups": [
       "g:17:1:2"
      ],
-     "odd": 4.17,
-     "prev": 4.18
+     "odd": 4.18,
+     "prev": 4.17
     },
     {
      "id": "mg:17:1:2:40-",
      "label": "Mais de 40",
-     "p": 0.2065,
+     "p": 0.2057,
      "teams": [
       1,
       2
@@ -1070,8 +1070,8 @@
      "groups": [
       "g:17:1:2"
      ],
-     "odd": 4.48,
-     "prev": 4.45
+     "odd": 4.5,
+     "prev": 4.48
     }
    ],
    "open": true
@@ -1088,24 +1088,24 @@
     {
      "id": "pts:17:1:o:103.5",
      "label": "Over 103,5",
-     "p": 0.4916,
+     "p": 0.4962,
      "teams": [
       1
      ],
      "groups": [],
-     "odd": 1.88,
-     "prev": null
+     "odd": 1.86,
+     "prev": 1.88
     },
     {
      "id": "pts:17:1:u:103.5",
      "label": "Under 103,5",
-     "p": 0.5084,
+     "p": 0.5038,
      "teams": [
       1
      ],
      "groups": [],
-     "odd": 1.82,
-     "prev": null
+     "odd": 1.83,
+     "prev": 1.82
     }
    ],
    "open": true
@@ -1122,24 +1122,24 @@
     {
      "id": "pts:17:6:o:97.5",
      "label": "Over 97,5",
-     "p": 0.5075,
+     "p": 0.5048,
      "teams": [
       6
      ],
      "groups": [],
-     "odd": 1.82,
-     "prev": 1.83
+     "odd": 1.83,
+     "prev": 1.82
     },
     {
      "id": "pts:17:6:u:97.5",
      "label": "Under 97,5",
-     "p": 0.4925,
+     "p": 0.4952,
      "teams": [
       6
      ],
      "groups": [],
-     "odd": 1.87,
-     "prev": 1.86
+     "odd": 1.86,
+     "prev": 1.87
     }
    ],
    "open": true
@@ -1156,24 +1156,24 @@
     {
      "id": "pts:17:10:o:116.5",
      "label": "Over 116,5",
-     "p": 0.5064,
+     "p": 0.5047,
      "teams": [
       10
      ],
      "groups": [],
-     "odd": 1.82,
-     "prev": null
+     "odd": 1.83,
+     "prev": 1.82
     },
     {
      "id": "pts:17:10:u:116.5",
      "label": "Under 116,5",
-     "p": 0.4936,
+     "p": 0.4953,
      "teams": [
       10
      ],
      "groups": [],
-     "odd": 1.87,
-     "prev": 1.88
+     "odd": 1.86,
+     "prev": 1.87
     }
    ],
    "open": true
@@ -1190,7 +1190,7 @@
     {
      "id": "pts:17:2:o:108.5",
      "label": "Over 108,5",
-     "p": 0.5073,
+     "p": 0.5064,
      "teams": [
       2
      ],
@@ -1201,7 +1201,7 @@
     {
      "id": "pts:17:2:u:108.5",
      "label": "Under 108,5",
-     "p": 0.4927,
+     "p": 0.4936,
      "teams": [
       2
      ],
@@ -1224,54 +1224,54 @@
     {
      "id": "hi:17:1",
      "label": "fredades",
-     "p": 0.1827,
+     "p": 0.186,
      "teams": [
       1
      ],
      "groups": [
       "hi:17"
      ],
-     "odd": 5.06,
-     "prev": 5.07
+     "odd": 4.97,
+     "prev": 5.06
     },
     {
      "id": "hi:17:6",
      "label": "urimus",
-     "p": 0.1293,
+     "p": 0.1281,
      "teams": [
       6
      ],
      "groups": [
       "hi:17"
      ],
-     "odd": 7.16,
-     "prev": 7.17
+     "odd": 7.22,
+     "prev": 7.16
     },
     {
      "id": "hi:17:10",
      "label": "RZabo",
-     "p": 0.4225,
+     "p": 0.4208,
      "teams": [
       10
      ],
      "groups": [
       "hi:17"
      ],
-     "odd": 2.19,
-     "prev": 2.18
+     "odd": 2.2,
+     "prev": 2.19
     },
     {
      "id": "hi:17:2",
      "label": "RaphaMansur",
-     "p": 0.2655,
+     "p": 0.2651,
      "teams": [
       2
      ],
      "groups": [
       "hi:17"
      ],
-     "odd": 3.48,
-     "prev": 3.64
+     "odd": 3.49,
+     "prev": 3.48
     }
    ],
    "open": true
@@ -1288,54 +1288,54 @@
     {
      "id": "lo:17:1",
      "label": "fredades",
-     "p": 0.2899,
+     "p": 0.2857,
      "teams": [
       1
      ],
      "groups": [
       "lo:17"
      ],
-     "odd": 3.19,
-     "prev": 3.18
+     "odd": 3.24,
+     "prev": 3.19
     },
     {
      "id": "lo:17:6",
      "label": "urimus",
-     "p": 0.3929,
+     "p": 0.3958,
      "teams": [
       6
      ],
      "groups": [
       "lo:17"
      ],
-     "odd": 2.35,
-     "prev": 2.33
+     "odd": 2.33,
+     "prev": 2.35
     },
     {
      "id": "lo:17:10",
      "label": "RZabo",
-     "p": 0.1156,
+     "p": 0.1164,
      "teams": [
       10
      ],
      "groups": [
       "lo:17"
      ],
-     "odd": 8.01,
-     "prev": 8.03
+     "odd": 7.95,
+     "prev": 8.01
     },
     {
      "id": "lo:17:2",
      "label": "RaphaMansur",
-     "p": 0.2016,
+     "p": 0.2021,
      "teams": [
       2
      ],
      "groups": [
       "lo:17"
      ],
-     "odd": 4.59,
-     "prev": 4.6
+     "odd": 4.58,
+     "prev": 4.59
     }
    ],
    "open": true
@@ -1352,28 +1352,28 @@
     {
      "id": "champ:6",
      "label": "urimus",
-     "p": 0.2711,
+     "p": 0.2706,
      "teams": [
       6
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 3.41,
-     "prev": 3.42
+     "odd": 3.42,
+     "prev": 3.41
     },
     {
      "id": "champ:10",
      "label": "RZabo",
-     "p": 0.7289,
+     "p": 0.7294,
      "teams": [
       10
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 1.27,
-     "prev": 1.26
+     "odd": 1.26,
+     "prev": 1.27
     }
    ],
    "open": true
@@ -1390,28 +1390,28 @@
     {
      "id": "third:1",
      "label": "fredades",
-     "p": 0.426,
+     "p": 0.4298,
      "teams": [
       1
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 2.17,
-     "prev": 2.2
+     "odd": 2.15,
+     "prev": 2.17
     },
     {
      "id": "third:2",
      "label": "RaphaMansur",
-     "p": 0.574,
+     "p": 0.5702,
      "teams": [
       2
      ],
      "groups": [
       "lt:playoff"
      ],
-     "odd": 1.61,
-     "prev": 1.59
+     "odd": 1.62,
+     "prev": 1.61
     }
    ],
    "open": true
@@ -1428,24 +1428,24 @@
     {
      "id": "sp:any_ge:17:140:y",
      "label": "Sim",
-     "p": 0.2712,
+     "p": 0.2706,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 3.41,
-     "prev": 3.4
+     "odd": 3.42,
+     "prev": 3.41
     },
     {
      "id": "sp:any_ge:17:140:n",
      "label": "Não",
-     "p": 0.7288,
+     "p": 0.7294,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 1.27,
-     "prev": 1.26
+     "odd": 1.26,
+     "prev": 1.27
     }
    ],
    "open": true
@@ -1462,18 +1462,18 @@
     {
      "id": "sp:any_ge:17:150:y",
      "label": "Sim",
-     "p": 0.1168,
+     "p": 0.1164,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 7.92,
-     "prev": 7.93
+     "odd": 7.95,
+     "prev": 7.92
     },
     {
      "id": "sp:any_ge:17:150:n",
      "label": "Não",
-     "p": 0.8832,
+     "p": 0.8836,
      "teams": [
       "*"
      ],
@@ -1496,7 +1496,7 @@
     {
      "id": "sp:any_lt:17:70:y",
      "label": "Sim",
-     "p": 0.2077,
+     "p": 0.208,
      "teams": [
       "*"
      ],
@@ -1507,7 +1507,7 @@
     {
      "id": "sp:any_lt:17:70:n",
      "label": "Não",
-     "p": 0.7923,
+     "p": 0.792,
      "teams": [
       "*"
      ],
@@ -1564,18 +1564,18 @@
     {
      "id": "sp:champ_seed12:y",
      "label": "Sim",
-     "p": 0.2711,
+     "p": 0.2706,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 3.19,
-     "prev": 3.2
+     "odd": 3.2,
+     "prev": 3.19
     },
     {
      "id": "sp:champ_seed12:n",
      "label": "Não",
-     "p": 0.7289,
+     "p": 0.7294,
      "teams": [
       "*"
      ],
@@ -1598,7 +1598,7 @@
     {
      "id": "sp:final_margin_lt:10:y",
      "label": "Sim",
-     "p": 0.2099,
+     "p": 0.2097,
      "teams": [
       "*"
      ],
@@ -1609,7 +1609,7 @@
     {
      "id": "sp:final_margin_lt:10:n",
      "label": "Não",
-     "p": 0.7901,
+     "p": 0.7903,
      "teams": [
       "*"
      ],
@@ -1632,7 +1632,7 @@
     {
      "id": "sp:champ_final_ge:120:y",
      "label": "Sim",
-     "p": 0.5314,
+     "p": 0.529,
      "teams": [
       "*"
      ],
@@ -1643,13 +1643,13 @@
     {
      "id": "sp:champ_final_ge:120:n",
      "label": "Não",
-     "p": 0.4686,
+     "p": 0.471,
      "teams": [
       "*"
      ],
      "groups": [],
-     "odd": 2.07,
-     "prev": 2.23
+     "odd": 2.06,
+     "prev": 2.07
     }
    ],
    "open": true
